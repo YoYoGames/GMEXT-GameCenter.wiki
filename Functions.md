@@ -18,9 +18,6 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_PresentView_Default()
 ```
 
-
-
-
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
