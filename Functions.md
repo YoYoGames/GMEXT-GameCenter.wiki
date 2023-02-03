@@ -18,6 +18,9 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_PresentView_Default()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
@@ -53,6 +56,9 @@ This is a single function block that can go on a module page listing several fun
 ```gml
 GameCenter_PresentView_Achievements
 ```
+
+
+
 
 ### Returns
 
@@ -131,6 +137,9 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_PresentView_Leaderboards()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
@@ -191,6 +200,7 @@ GameCenter_PresentView_Leaderboard(id,timescope,playerscope)
 replaces_this_function()
 ```
 
+---
 # LocalPlayer Functions
 
 <a id="top"></a>
@@ -210,6 +220,9 @@ This is a single function block that can go on a module page listing several fun
 ```gml
 GameCenter_LocalPlayer_Authenticate()
 ```
+
+
+
 
 ### Returns
 
@@ -247,6 +260,9 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_LocalPlayer_IsAuthenticated()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
@@ -283,9 +299,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_LocalPlayer_IsUnderage()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -317,6 +337,9 @@ This is a single function block that can go on a module page listing several fun
 ```gml
 GameCenter_LocalPlayer_GetInfo()
 ```
+
+
+
 
 ### Returns
 
@@ -354,9 +377,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_LocalPlayer_IsMultiplayerGamingRestricted()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -389,9 +416,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -405,6 +436,7 @@ GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
 replaces_this_function()
 ```
 
+---
 # SavedGames Functions
 
 <a id="top"></a>
@@ -424,6 +456,9 @@ This is a single function block that can go on a module page listing several fun
 ```gml
 GameCenter_SavedGames_Fetch()
 ```
+
+
+
 
 ### Returns
 
@@ -608,6 +643,7 @@ GameCenter_SavedGames_ResolveConflict(conlfict_id,data)
 replaces_this_function()
 ```
 
+---
 # Leaderboard Functions
 
 <a id="top"></a>
@@ -638,6 +674,7 @@ GameCenter_Leaderboard_Submit(id,score,context)
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -721,9 +758,11 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeE
 |rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 |rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -737,6 +776,7 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeE
 replaces_this_function()
 ```
 
+---
 # Achievement Functions
 
 <a id="top"></a>
@@ -763,9 +803,11 @@ GameCenter_Achievement_Report(identifier,percent,showcompletionbanner)
 |percent|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 |showcompletionbanner|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -798,9 +840,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_Achievement_ResetAll()
 ```
 
+
+
+
 ### Returns
 
 > [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm) Description
+
 
 ### Example
 
@@ -833,9 +879,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_Achievement_Load()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -850,7 +900,6 @@ replaces_this_function()
 ```
 
 ---
-
 # MacOS Functions
 
 <a id="top"></a>
@@ -878,9 +927,11 @@ GameCenter_MacOS_RegisterCallbacks(please,do,NOT,call)
 |NOT|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
 |call|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
 
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -917,9 +968,11 @@ GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
 |---|---|---|
 |result_of_window_handle|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
 
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -933,6 +986,7 @@ GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
 replaces_this_function()
 ```
 
+---
 # AccessPoint Functions
 
 <a id="top"></a>
@@ -957,9 +1011,11 @@ GameCenter_AccessPoint_SetActive(isActive)
 |---|---|---|
 |isActive|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -992,9 +1048,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_AccessPoint_GetActive()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1031,9 +1091,11 @@ GameCenter_AccessPoint_SetLocation(pointlocation)
 |---|---|---|
 |pointlocation|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1066,9 +1128,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_AccessPoint_GetLocation()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1101,9 +1167,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_AccessPoint_IsPresentingGameCenter()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1136,9 +1206,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_AccessPoint_IsVisible()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1175,9 +1249,11 @@ GameCenter_AccessPoint_SetShowHighlights(show)
 |---|---|---|
 |show|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1210,9 +1286,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_AccessPoint_GetShowHighlights()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1249,9 +1329,11 @@ GameCenter_AccessPoint_GetCoordinate(coordinate)
 |---|---|---|
 |coordinate|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1288,9 +1370,11 @@ GameCenter_AccessPoint_PresentWithState(state)
 |---|---|---|
 |state|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1323,9 +1407,13 @@ This is a single function block that can go on a module page listing several fun
 GameCenter_AccessPoint_Present()
 ```
 
+
+
+
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
 
 ### Example
 
@@ -1338,3 +1426,5 @@ GameCenter_AccessPoint_Present()
 ```gml
 replaces_this_function()
 ```
+
+---
