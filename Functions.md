@@ -335,6 +335,76 @@ GameCenter_LocalPlayer_GetInfo()
 replaces_this_function()
 ```
 
+---
+<a id="top"></a>
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+## GameCenter_LocalPlayer_IsMultiplayerGamingRestricted
+
+Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+
+This is a single function block that can go on a module page listing several functions.
+
+> __:information_source: NOTE__ A note that can have some text, etc.
+
+### Syntax
+
+```gml
+GameCenter_LocalPlayer_IsMultiplayerGamingRestricted()
+```
+
+### Returns
+
+> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
+### Example
+
+```gml
+GameCenter_LocalPlayer_IsMultiplayerGamingRestricted()
+```
+
+### Replaces
+
+```gml
+replaces_this_function()
+```
+
+---
+<a id="top"></a>
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+## GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted
+
+Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+
+This is a single function block that can go on a module page listing several functions.
+
+> __:information_source: NOTE__ A note that can have some text, etc.
+
+### Syntax
+
+```gml
+GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
+```
+
+### Returns
+
+> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
+### Example
+
+```gml
+GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
+```
+
+### Replaces
+
+```gml
+replaces_this_function()
+```
+
 # SavedGames Functions
 
 <a id="top"></a>
@@ -581,6 +651,92 @@ GameCenter_Leaderboard_Submit(id,score,context)
 replaces_this_function()
 ```
 
+---
+<a id="top"></a>
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+## GameCenter_Leaderboard_LoadGlobal
+
+Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+
+This is a single function block that can go on a module page listing several functions.
+
+> __:information_source: NOTE__ A note that can have some text, etc.
+
+### Syntax
+
+```gml
+GameCenter_Leaderboard_LoadGlobal(leaderboardID,timeScope,rangeStart,rangeEnd)
+```
+
+|Argument|Type|Description|
+|---|---|---|
+|leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
+|timeScope|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+
+
+### Returns
+
+> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
+
+### Example
+
+```gml
+GameCenter_Leaderboard_LoadGlobal(leaderboardID,timeScope,rangeStart,rangeEnd)
+```
+
+### Replaces
+
+```gml
+replaces_this_function()
+```
+
+---
+<a id="top"></a>
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+## GameCenter_Leaderboard_LoadFriendsOnly
+
+Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+
+This is a single function block that can go on a module page listing several functions.
+
+> __:information_source: NOTE__ A note that can have some text, etc.
+
+### Syntax
+
+```gml
+GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeEnd)
+```
+
+|Argument|Type|Description|
+|---|---|---|
+|leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
+|timeScope|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+
+### Returns
+
+> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
+### Example
+
+```gml
+GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeEnd)
+```
+
+### Replaces
+
+```gml
+replaces_this_function()
+```
+
 # Achievement Functions
 
 <a id="top"></a>
@@ -658,6 +814,43 @@ GameCenter_Achievement_ResetAll()
 replaces_this_function()
 ```
 
+---
+<a id="top"></a>
+<!-- Page HTML do not touch -->
+<a /><p align="right">[Back To Top](#top)</p>
+
+## GameCenter_Achievement_Load
+
+Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+
+This is a single function block that can go on a module page listing several functions.
+
+> __:information_source: NOTE__ A note that can have some text, etc.
+
+### Syntax
+
+```gml
+GameCenter_Achievement_Load()
+```
+
+### Returns
+
+> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
+### Example
+
+```gml
+GameCenter_Achievement_Load()
+```
+
+### Replaces
+
+```gml
+replaces_this_function()
+```
+
+---
+
 # MacOS Functions
 
 <a id="top"></a>
@@ -732,76 +925,6 @@ GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
 
 ```gml
 GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
----
-<a id="top"></a>
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-## GameCenter_LocalPlayer_IsMultiplayerGamingRestricted
-
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
-
-This is a single function block that can go on a module page listing several functions.
-
-> __:information_source: NOTE__ A note that can have some text, etc.
-
-### Syntax
-
-```gml
-GameCenter_LocalPlayer_IsMultiplayerGamingRestricted()
-```
-
-### Returns
-
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
-### Example
-
-```gml
-GameCenter_LocalPlayer_IsMultiplayerGamingRestricted()
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
----
-<a id="top"></a>
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-## GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted
-
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
-
-This is a single function block that can go on a module page listing several functions.
-
-> __:information_source: NOTE__ A note that can have some text, etc.
-
-### Syntax
-
-```gml
-GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
-```
-
-### Returns
-
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
-### Example
-
-```gml
-GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
 ```
 
 ### Replaces
@@ -1215,126 +1338,3 @@ GameCenter_AccessPoint_Present()
 ```gml
 replaces_this_function()
 ```
-
----
-<a id="top"></a>
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-## GameCenter_Leaderboard_LoadGlobal
-
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
-
-This is a single function block that can go on a module page listing several functions.
-
-> __:information_source: NOTE__ A note that can have some text, etc.
-
-### Syntax
-
-```gml
-GameCenter_Leaderboard_LoadGlobal(leaderboardID,timeScope,rangeStart,rangeEnd)
-```
-
-|Argument|Type|Description|
-|---|---|---|
-|leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|timeScope|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-|rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-|rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-
-
-### Returns
-
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
-
-### Example
-
-```gml
-GameCenter_Leaderboard_LoadGlobal(leaderboardID,timeScope,rangeStart,rangeEnd)
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
----
-<a id="top"></a>
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-## GameCenter_Leaderboard_LoadFriendsOnly
-
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
-
-This is a single function block that can go on a module page listing several functions.
-
-> __:information_source: NOTE__ A note that can have some text, etc.
-
-### Syntax
-
-```gml
-GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeEnd)
-```
-
-|Argument|Type|Description|
-|---|---|---|
-|leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|timeScope|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-|rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-|rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-
-### Returns
-
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
-### Example
-
-```gml
-GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeEnd)
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
----
-<a id="top"></a>
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-## GameCenter_Achievement_Load
-
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
-
-This is a single function block that can go on a module page listing several functions.
-
-> __:information_source: NOTE__ A note that can have some text, etc.
-
-### Syntax
-
-```gml
-GameCenter_Achievement_Load()
-```
-
-### Returns
-
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
-### Example
-
-```gml
-GameCenter_Achievement_Load()
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
----
