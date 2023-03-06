@@ -6,9 +6,16 @@
 
 ## GameCenter_PresentView_Default
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function displays the general Apple GameCenter overlay
+screen with information on achievements and leaderboards. This overlay
+will trigger an ASYNC SOCIAL EVENT when closed.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_PresentView_DidFinish\"
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -17,6 +24,9 @@ This is a single function block that can go on a module page listing several fun
 ```gml
 GameCenter_PresentView_Default()
 ```
+
+
+
 
 ### Returns
 
@@ -42,9 +52,16 @@ replaces_this_function()
 
 ## GameCenter_PresentView_Achievements
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function displays the Apple GameCenter achievement
+overlay screen with all your achievement information. This overlay will
+trigger an ASYNC SOCIAL EVENT when closed.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_PresentView_DidFinish\"
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -81,9 +98,21 @@ replaces_this_function()
 
 ## GameCenter_PresentView_Achievement
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function displays the Apple GameCenter achievement
+overlay screen with the information of the specified achievement. This
+overlay will trigger an ASYNC SOCIAL EVENT when closed.
+
+Params:
+
+> *{string}* **achievementId**: The unique achievement identification
+> string.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_PresentView_DidFinish\"
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -122,9 +151,18 @@ replaces_this_function()
 
 ## GameCenter_PresentView_Leaderboards
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function displays the Apple GameCenter achievement
+overlay screen with all your leaderboards information. This overlay will
+trigger an ASYNC SOCIAL EVENT when closed.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_PresentView_DidFinish\"
+
+#   {#section-9}
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -161,9 +199,22 @@ replaces_this_function()
 
 ## GameCenter_PresentView_Leaderboard
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function displays the Apple GameCenter leaderboard
+overlay screen with the information of a specific leaderboard. This
+overlay will trigger an ASYNC SOCIAL EVENT when closed.
+
+Params:
+
+> *{string}* **leaderId**: The unique leaderboard identification string.
+>
+> *{[[Time Scope]{.underline}](#time-scope)}* **timeScope**: The time
+> scope to be displayed.
+>
+> *{[[Player Scope]{.underline}](#player-scope)}* **playerScope**: The
+> player scope to be displayed.
+
+Returns: N/A
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -206,9 +257,20 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_Authenticate
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function requests the API for user authentication with
+GameCenter credentials. When using the Apple GameCenter extension you
+need to call this function before using any other functions. The
+function will not return any value but it will create a request that
+will trigger an ASYNC SOCIAL EVENT callback upon completion.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_Authenticate\"
+>
+> success: {*boolean*} whether or not the task succeeded.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -245,9 +307,11 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_IsAuthenticated
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function checks if the current logged in user is
+authenticated or not.
+
+Returns: {*boolean*} whether or not authentication succeeded.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -284,9 +348,11 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_IsUnderage
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function checks if the current logged in user is
+underage or not.
+
+Returns: {*boolean*} whether or not the current player is underaged.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -323,9 +389,13 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_GetInfo
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function queries the Apple GameCenter server for
+information on the current player. The function will return a json
+formatted string that can be parsed into a struct using **json_parse**.
+
+Returns: {[[PlayerJSON]{.underline}](#playerjson)} A **json formatted
+string** containing player information.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -362,9 +432,7 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_IsMultiplayerGamingRestricted
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -401,9 +469,7 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -442,9 +508,22 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_Fetch
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function requests the Apple GameCenter API to fetch
+all the existing saved slots. The function will not return any value but
+it will create a request that will trigger an ASYNC SOCIAL EVENT
+callback when the task is resolved.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_SavedGames_Fetch\"
+>
+> success: {*boolean*} whether or not the task succeeded.
+>
+> slots: {string} **json formatted** string with an **array** of
+> [[SlotJSON]{.underline}](#slotjson).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -481,9 +560,33 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_Save
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function requests the Apple GameCenter API to save a
+data string to a save slot, if the slot doesn't exist it gets created
+(if it exists data is overwritten). The function will not return any
+value but it will create a request that will trigger an ASYNC SOCIAL
+EVENT callback when the task is resolved.
+
+Params:
+
+> *{string}* **slotName**: the unique identifier of the save game slot.
+>
+> *{string}* **data**: the data string to be saved. Note that you can
+> save complex data by using structs/arrays/maps/lists and converting
+> them to strings.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_SavedGames_Save\"
+>
+> success: {*boolean*} whether or not the task succeeded.
+>
+> name: the unique identifier of the save game slot.
+>
+> slot: {string} **json formatted** string following the
+> [[SlotJSON]{.underline}](#slotjson) structure.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -523,9 +626,23 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_Delete
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function requests the Apple GameCenter API to delete
+an existing save slot with the given name. The function will not return
+any value but it will create a request that will trigger an ASYNC SOCIAL
+EVENT callback when the task is resolved.
+
+Params:
+
+> *{string}* **name**: the unique identifier of the save game slot.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_SavedGames_Delete\"
+>
+> success: {*boolean*} whether or not the task succeeded.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -564,9 +681,27 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_GetData
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function requests the Apple GameCenter API to get the
+data string saved inside a given save slot. The function will not return
+any value but it will create a request that will trigger an ASYNC SOCIAL
+EVENT callback when the task is resolved.
+
+Params:
+
+> *{string}* **slotName**: the unique identifier of the save game slot.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_SavedGames_GetData\"
+>
+> success: {*boolean*} whether or not the task succeeded.
+
+**\<if successful\>**
+
+> data: {*string*} the data stored inside the save slot.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -605,9 +740,33 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_ResolveConflict
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function requests the Apple GameCenter API to perform
+a conflict resolution given a conflict id. The function will not return
+any value but it will create a request that will trigger an ASYNC SOCIAL
+EVENT callback when the task is resolved.
+
+Params:
+
+> *{real}* **conflictId**: the unique identifier of the conflict.
+>
+> *{string}* **data**: a string containing the data you want to save
+> (note you can use json formatted string to store data).
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_SavedGames_ResolveConflict\"
+>
+> success: {*boolean*} whether or not the task succeeded.
+>
+> conflict_ind: {*real*} the unique identification index of the resolved
+> conflict.
+
+##  {#section-7}
+
+##   {#section-8}
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -649,9 +808,27 @@ replaces_this_function()
 
 ## GameCenter_Leaderboard_Submit
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function requests the Apple GameCenter API to submit a
+score to a given leaderboard. The function will not return any value but
+it will create a request that will trigger an ASYNC SOCIAL EVENT
+callback when the task is resolved.
+
+Params:
+
+> *{string}* **leaderId**: the unique identifier of the leaderboard.
+>
+> *{real}* **score**: the value to be submitted to the leaderboard
+> (remember that only the highest score value is displayed in the
+> leaderboard).
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_Leaderboard_Submit\"
+>
+> success: {*boolean*} whether or not the task succeeded.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -692,9 +869,7 @@ replaces_this_function()
 
 ## GameCenter_Leaderboard_LoadGlobal
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -736,9 +911,7 @@ replaces_this_function()
 
 ## GameCenter_Leaderboard_LoadFriendsOnly
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -782,9 +955,21 @@ replaces_this_function()
 
 ## GameCenter_Achievement_Report
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function requests the Apple GameCenter API to update
+the completion percentage of the given achievement. The function will
+not return any value but it will create a request that will trigger an
+ASYNC SOCIAL EVENT callback upon completion.
+
+Returns: N/A
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_Achievements_Report\"
+>
+> success: {*boolean*} whether or not the task succeeded.
+>
+> achievement_id: {*string*} The unique name of the achievement.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -825,9 +1010,16 @@ replaces_this_function()
 
 ## GameCenter_Achievement_ResetAll
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function resets all previously earned/reported
+achievements. This function is for debug purposes only and should not be
+used in production, unless specifically required..
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_Achievements_ResetAll\"
+>
+> success: {*boolean*} whether or not the task succeeded.
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -864,9 +1056,22 @@ replaces_this_function()
 
 ## GameCenter_Achievement_Load
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
+Description: This function will load data from all the achievements the
+player has progressed on.
+
+Triggers: ASYNC SOCIAL EVENT
+
+> type: \"GameCenter_Achievements_Load\"
+>
+> success: {*boolean*} whether or not the task succeeded.
+>
+> data: {Array.[[AchievementJSON]{.underline}](#achievementjson)} A
+> **json formatted string** containing an array of
+> [[AchievementJSON]{.underline}](#achievementjson) information (can be
+> parsed into a struct using json_parse)
+
+##   {#section-5}
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -905,9 +1110,7 @@ replaces_this_function()
 
 ## GameCenter_MacOS_RegisterCallbacks
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -949,9 +1152,7 @@ replaces_this_function()
 
 ## GameCenter_MacOS_SetWindowHandle
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -992,9 +1193,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_SetActive
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1033,9 +1232,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_GetActive
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1072,9 +1269,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_SetLocation
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1113,9 +1308,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_GetLocation
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1152,9 +1345,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_IsPresentingGameCenter
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1191,9 +1382,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_IsVisible
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1230,9 +1419,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_SetShowHighlights
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1271,9 +1458,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_GetShowHighlights
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1310,9 +1495,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_GetCoordinate
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1351,9 +1534,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_PresentWithState
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
@@ -1392,9 +1573,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_Present
 
-Description of the function and its intended use. Links like this [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm).
 
-This is a single function block that can go on a module page listing several functions.
 
 > __:information_source: NOTE__ A note that can have some text, etc.
 
