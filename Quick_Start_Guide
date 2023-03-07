@@ -107,7 +107,7 @@ Even though not all old functions map perfectly into the new API, the following 
 
 * [`GameCenter_Achievement_Report(...)`](Functions.md#gamecenter_achievement_report) ⇔ `achievement_post()`
   * triggers the event of type "GameCenter_Achievement_Report" (more details)
-* [`GameCenter_Achievement_ResetAll()`](Functions.md#gamecenter_achievement_resetall) ⇔ `achievement_resetl()`
+* [`GameCenter_Achievement_ResetAll()`](Functions.md#gamecenter_achievement_resetall) ⇔ `achievement_reset()`
   * triggers the event of type "GameCenter_Achievement_ResetAll" (more details)
 * [`GameCenter_PresentView_Achievements()`](Functions.md#gamecenter_presentview_achievements) ⇔ `achievement_show_achievements()`
 * [`GameCenter_PresentView_Achievement(...)`](Functions.md#gamecenter_presentview_achievement) shows a specific leaderboard.
