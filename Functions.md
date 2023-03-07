@@ -6,18 +6,7 @@
 
 ## GameCenter_PresentView_Default
 
-Description: This function displays the general Apple GameCenter overlay
-screen with information on achievements and leaderboards. This overlay
-will trigger an ASYNC SOCIAL EVENT when closed.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_PresentView_DidFinish\"
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+This function displays the general Apple GameCenter overlay screen with information on achievements and leaderboards. This overlay will trigger an ASYNC SOCIAL EVENT when closed.
 
 ### Syntax
 
@@ -25,13 +14,13 @@ Triggers: ASYNC SOCIAL EVENT
 GameCenter_PresentView_Default()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+> N/A
 
+### Triggers:
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_PresentView_DidFinish`
 
 ### Example
 
@@ -52,37 +41,28 @@ replaces_this_function()
 
 ## GameCenter_PresentView_Achievements
 
-Description: This function displays the Apple GameCenter achievement
-overlay screen with all your achievement information. This overlay will
-trigger an ASYNC SOCIAL EVENT when closed.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_PresentView_DidFinish\"
+This function displays the Apple GameCenter achievement overlay screen with all your achievement information. This overlay will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
+Returns: N/A
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_PresentView_DidFinish`
 
 ### Syntax
 
 ```gml
-GameCenter_PresentView_Achievements
+GameCenter_PresentView_Achievements();
 ```
-
-
-
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_PresentView_Achievements
+GameCenter_PresentView_Achievements();
 ```
 
 ### Replaces
@@ -98,23 +78,13 @@ replaces_this_function()
 
 ## GameCenter_PresentView_Achievement
 
-Description: This function displays the Apple GameCenter achievement
-overlay screen with the information of the specified achievement. This
-overlay will trigger an ASYNC SOCIAL EVENT when closed.
-
-Params:
-
-> *{string}* **achievementId**: The unique achievement identification
-> string.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_PresentView_DidFinish\"
+This function displays the Apple GameCenter achievement overlay screen with the information of the specified achievement. This overlay will trigger an ASYNC SOCIAL EVENT when closed.
 
+Returns: N/A
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_PresentView_DidFinish`
 
 ### Syntax
 
@@ -124,18 +94,16 @@ GameCenter_PresentView_Achievement(achievement_id)
 
 |Argument|Type|Description|
 |---|---|---|
-|achievement_id|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-
+|achievement_id|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique achievement identification string.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_PresentView_Achievement(achievement_id)
+GameCenter_PresentView_Achievement(achievement_id);
 ```
 
 ### Replaces
@@ -151,20 +119,13 @@ replaces_this_function()
 
 ## GameCenter_PresentView_Leaderboards
 
-Description: This function displays the Apple GameCenter achievement
-overlay screen with all your leaderboards information. This overlay will
-trigger an ASYNC SOCIAL EVENT when closed.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_PresentView_DidFinish\"
-
-#   {#section-9}
+This function displays the Apple GameCenter achievement overlay screen with all your leaderboards information. This overlay will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
+Returns: N/A
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_PresentView_DidFinish`
 
 ### Syntax
 
@@ -172,18 +133,14 @@ Triggers: ASYNC SOCIAL EVENT
 GameCenter_PresentView_Leaderboards()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_PresentView_Leaderboards()
+GameCenter_PresentView_Leaderboards();
 ```
 
 ### Replaces
@@ -199,47 +156,28 @@ replaces_this_function()
 
 ## GameCenter_PresentView_Leaderboard
 
-Description: This function displays the Apple GameCenter leaderboard
-overlay screen with the information of a specific leaderboard. This
-overlay will trigger an ASYNC SOCIAL EVENT when closed.
-
-Params:
-
-> *{string}* **leaderId**: The unique leaderboard identification string.
->
-> *{[[Time Scope]{.underline}](#time-scope)}* **timeScope**: The time
-> scope to be displayed.
->
-> *{[[Player Scope]{.underline}](#player-scope)}* **playerScope**: The
-> player scope to be displayed.
-
-Returns: N/A
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+This function displays the Apple GameCenter leaderboard overlay screen with the information of a specific leaderboard. This overlay will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
 ### Syntax
 
 ```gml
-GameCenter_PresentView_Leaderboard(id,timescope,playerscope)
+GameCenter_PresentView_Leaderboard(id, timescope, playerscope)
 ```
 
 |Argument|Type|Description|
 |---|---|---|
-|id|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|timescope|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-|playerscope|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-
+|id|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique leaderboard identification string.|
+|timescope|[GameCenter_Leaderboard_TimeScope](Constants.md#gamecenter_leaderboard_timescope)|The time scope to be displayed.|
+|playerscope|[GameCenter_Leaderboard_PlayerScope](Constants.md#gamecenter_leaderboard_playerscope)|The player scope to be displayed.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_PresentView_Leaderboard(id,timescope,playerscope)
+GameCenter_PresentView_Leaderboard(id, timescope, playerscope);
 ```
 
 ### Replaces
@@ -257,22 +195,13 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_Authenticate
 
-Description: This function requests the API for user authentication with
-GameCenter credentials. When using the Apple GameCenter extension you
-need to call this function before using any other functions. The
-function will not return any value but it will create a request that
-will trigger an ASYNC SOCIAL EVENT callback upon completion.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_Authenticate\"
->
-> success: {*boolean*} whether or not the task succeeded.
+This function requests the API for user authentication with GameCenter credentials. When using the Apple GameCenter extension you need to call this function before using any other functions. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback upon completion.
 
+### Triggers
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Authenticate`
+
+success: {*boolean*} whether or not the task succeeded.
 
 ### Syntax
 
@@ -280,18 +209,14 @@ Triggers: ASYNC SOCIAL EVENT
 GameCenter_LocalPlayer_Authenticate()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_Authenticate()
+GameCenter_LocalPlayer_Authenticate();
 ```
 
 ### Replaces
@@ -307,13 +232,7 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_IsAuthenticated
 
-Description: This function checks if the current logged in user is
-authenticated or not.
-
-Returns: {*boolean*} whether or not authentication succeeded.
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+This function checks if the current logged in user is authenticated or not.
 
 ### Syntax
 
@@ -321,18 +240,14 @@ Returns: {*boolean*} whether or not authentication succeeded.
 GameCenter_LocalPlayer_IsAuthenticated()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Whether or not authentication succeeded.
 
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_IsAuthenticated()
+GameCenter_LocalPlayer_IsAuthenticated();
 ```
 
 ### Replaces
@@ -348,13 +263,7 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_IsUnderage
 
-Description: This function checks if the current logged in user is
-underage or not.
-
-Returns: {*boolean*} whether or not the current player is underaged.
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+This function checks if the current logged in user is underage or not.
 
 ### Syntax
 
@@ -362,18 +271,14 @@ Returns: {*boolean*} whether or not the current player is underaged.
 GameCenter_LocalPlayer_IsUnderage()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Whether or not the current player is underaged.
 
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_IsUnderage()
+GameCenter_LocalPlayer_IsUnderage();
 ```
 
 ### Replaces
@@ -389,15 +294,7 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_GetInfo
 
-Description: This function queries the Apple GameCenter server for
-information on the current player. The function will return a json
-formatted string that can be parsed into a struct using **json_parse**.
-
-Returns: {[[PlayerJSON]{.underline}](#playerjson)} A **json formatted
-string** containing player information.
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+This function queries the Apple GameCenter server for information on the current player. The function will return a JSON formatted string that can be parsed into a struct using [`json_parse`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm).
 
 ### Syntax
 
@@ -405,18 +302,15 @@ string** containing player information.
 GameCenter_LocalPlayer_GetInfo()
 ```
 
-
-
-
 ### Returns
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm) Description
+> [PlayerJSON](JSON_Structs.md#playerjson) A **JSON formatted string** containing player information.
 
 
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_GetInfo()
+GameCenter_LocalPlayer_GetInfo();
 ```
 
 ### Replaces
@@ -434,26 +328,20 @@ replaces_this_function()
 
 
 
-> __:information_source: NOTE__ A note that can have some text, etc.
-
 ### Syntax
 
 ```gml
 GameCenter_LocalPlayer_IsMultiplayerGamingRestricted()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Whether multiplayer gaming is restricted or not.
 
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_IsMultiplayerGamingRestricted()
+GameCenter_LocalPlayer_IsMultiplayerGamingRestricted();
 ```
 
 ### Replaces
@@ -471,21 +359,15 @@ replaces_this_function()
 
 
 
-> __:information_source: NOTE__ A note that can have some text, etc.
-
 ### Syntax
 
 ```gml
 GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Whether personalized communication is restricted or not.
 
 ### Example
 
@@ -508,43 +390,34 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_Fetch
 
-Description: This function requests the Apple GameCenter API to fetch
-all the existing saved slots. The function will not return any value but
-it will create a request that will trigger an ASYNC SOCIAL EVENT
-callback when the task is resolved.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_SavedGames_Fetch\"
->
-> success: {*boolean*} whether or not the task succeeded.
->
-> slots: {string} **json formatted** string with an **array** of
-> [[SlotJSON]{.underline}](#slotjson).
+This function requests the Apple GameCenter API to fetch all the existing saved slots. The function will not return any value but it will create a request that will trigger an ASYNC SOCIAL EVENT callback when the task is resolved.
 
+### Triggers
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_Fetch`
+
+> success: {*boolean*} whether or not the task succeeded.
+
+>
+
+> slots: {string} **json formatted** string with an **array** of
+
+> [[SlotJSON]{.underline}](#slotjson).
 
 ### Syntax
 
 ```gml
-GameCenter_SavedGames_Fetch()
+GameCenter_SavedGames_Fetch();
 ```
-
-
-
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_SavedGames_Fetch()
+GameCenter_SavedGames_Fetch();
 ```
 
 ### Replaces
@@ -560,57 +433,37 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_Save
 
-Description: This function requests the Apple GameCenter API to save a
-data string to a save slot, if the slot doesn't exist it gets created
-(if it exists data is overwritten). The function will not return any
-value but it will create a request that will trigger an ASYNC SOCIAL
-EVENT callback when the task is resolved.
-
-Params:
-
-> *{string}* **slotName**: the unique identifier of the save game slot.
->
-> *{string}* **data**: the data string to be saved. Note that you can
-> save complex data by using structs/arrays/maps/lists and converting
-> them to strings.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_SavedGames_Save\"
->
-> success: {*boolean*} whether or not the task succeeded.
->
-> name: the unique identifier of the save game slot.
->
-> slot: {string} **json formatted** string following the
-> [[SlotJSON]{.underline}](#slotjson) structure.
+This function requests the Apple GameCenter API to save a data string to a save slot, if the slot doesn't exist it gets created (if it exists data is overwritten). The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
+### Triggers
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_Save`
+
+|Key|Type|Description|
+|---|---|---|
+|success|{*boolean*}|Whether or not the task succeeded.|
+|name||the unique identifier of the save game slot.|
+|slot|{string}|**json formatted** string following the [SlotJSON](JSON_Structs.md#slotjson) structure.|
 
 ### Syntax
 
 ```gml
-GameCenter_SavedGames_Save(name,data)
+GameCenter_SavedGames_Save(name, data)
 ```
 
 |Argument|Type|Description|
 |---|---|---|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-
+|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique identifier of the save game slot.|
+|data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The data string to be saved. Note that you can save complex data by using structs/arrays/maps/lists and converting them to strings.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_SavedGames_Save(name,data)
+GameCenter_SavedGames_Save(name, data);
 ```
 
 ### Replaces
@@ -626,25 +479,13 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_Delete
 
-Description: This function requests the Apple GameCenter API to delete
-an existing save slot with the given name. The function will not return
-any value but it will create a request that will trigger an ASYNC SOCIAL
-EVENT callback when the task is resolved.
-
-Params:
-
-> *{string}* **name**: the unique identifier of the save game slot.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_SavedGames_Delete\"
->
-> success: {*boolean*} whether or not the task succeeded.
+This function requests the Apple GameCenter API to delete an existing save slot with the given name. The function will not return any value but it will create a request that will trigger an ASYNC SOCIAL EVENT callback when the task is resolved.
 
+### Triggers
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_Delete`
+
+> success: {*boolean*} whether or not the task succeeded.
 
 ### Syntax
 
@@ -654,18 +495,16 @@ GameCenter_SavedGames_Delete(name)
 
 |Argument|Type|Description|
 |---|---|---|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-
+|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique identifier of the save game slot.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_SavedGames_Delete(name)
+GameCenter_SavedGames_Delete(name);
 ```
 
 ### Replaces
@@ -681,29 +520,17 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_GetData
 
-Description: This function requests the Apple GameCenter API to get the
-data string saved inside a given save slot. The function will not return
-any value but it will create a request that will trigger an ASYNC SOCIAL
-EVENT callback when the task is resolved.
-
-Params:
-
-> *{string}* **slotName**: the unique identifier of the save game slot.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_SavedGames_GetData\"
->
-> success: {*boolean*} whether or not the task succeeded.
-
-**\<if successful\>**
-
-> data: {*string*} the data stored inside the save slot.
+This function requests the Apple GameCenter API to get the data string saved inside a given save slot. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
+### Triggers
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_GetData`
+
+> success: {*boolean*} whether or not the task succeeded.
+
+**\<if successful\>**
+
+> data: {*string*} the data stored inside the save slot.
 
 ### Syntax
 
@@ -713,18 +540,17 @@ GameCenter_SavedGames_GetData(name)
 
 |Argument|Type|Description|
 |---|---|---|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
+|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique identifier of the save game slot.|
 
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_SavedGames_GetData(name)
+GameCenter_SavedGames_GetData(name);
 ```
 
 ### Replaces
@@ -740,57 +566,34 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_ResolveConflict
 
-Description: This function requests the Apple GameCenter API to perform
-a conflict resolution given a conflict id. The function will not return
-any value but it will create a request that will trigger an ASYNC SOCIAL
-EVENT callback when the task is resolved.
-
-Params:
-
-> *{real}* **conflictId**: the unique identifier of the conflict.
->
-> *{string}* **data**: a string containing the data you want to save
-> (note you can use json formatted string to store data).
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_SavedGames_ResolveConflict\"
->
-> success: {*boolean*} whether or not the task succeeded.
->
-> conflict_ind: {*real*} the unique identification index of the resolved
-> conflict.
-
-##  {#section-7}
-
-##   {#section-8}
+This function requests the Apple GameCenter API to perform a conflict resolution given a conflict id. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
+### Triggers
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_ResolveConflict`
+
+> success: {*boolean*} whether or not the task succeeded.
+> conflict_ind: {*real*} the unique identification index of the resolved conflict.
 
 ### Syntax
 
 ```gml
-GameCenter_SavedGames_ResolveConflict(conlfict_id,data)
+GameCenter_SavedGames_ResolveConflict(conlfict_id, data)
 ```
 
 |Argument|Type|Description|
 |---|---|---|
-|conlfict_id|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-|data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-
+|conlfict_id|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The unique identifier of the conflict.|
+|data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A string containing the data you want to save (note you can use JSON formatted string to store data)|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_SavedGames_ResolveConflict(conlfict_id,data)
+GameCenter_SavedGames_ResolveConflict(conlfict_id, data);
 ```
 
 ### Replaces
@@ -808,26 +611,46 @@ replaces_this_function()
 
 ## GameCenter_Leaderboard_Submit
 
-Description: This function requests the Apple GameCenter API to submit a
-score to a given leaderboard. The function will not return any value but
-it will create a request that will trigger an ASYNC SOCIAL EVENT
-callback when the task is resolved.
-
-Params:
-
-> *{string}* **leaderId**: the unique identifier of the leaderboard.
->
-> *{real}* **score**: the value to be submitted to the leaderboard
-> (remember that only the highest score value is displayed in the
-> leaderboard).
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_Leaderboard_Submit\"
->
-> success: {*boolean*} whether or not the task succeeded.
+Description: This function requests the Apple GameCenter API to submit a
+
+score to a given leaderboard. The function will not return any value but
+
+it will create a request that will trigger an ASYNC SOCIAL EVENT
+
+callback when the task is resolved.
+
+
+
+Params:
+
+
+
+> *{string}* **leaderId**: the unique identifier of the leaderboard.
+
+>
+
+> *{real}* **score**: the value to be submitted to the leaderboard
+
+> (remember that only the highest score value is displayed in the
+
+> leaderboard).
+
+
+
+Returns: N/A
+
+
+
+Triggers: ASYNC SOCIAL EVENT
+
+
+
+> type: \"GameCenter_Leaderboard_Submit\"
+
+>
+
+> success: {*boolean*} whether or not the task succeeded.
+
 
 
 > __:information_source: NOTE__ A note that can have some text, etc.
@@ -955,20 +778,34 @@ replaces_this_function()
 
 ## GameCenter_Achievement_Report
 
-Description: This function requests the Apple GameCenter API to update
-the completion percentage of the given achievement. The function will
-not return any value but it will create a request that will trigger an
-ASYNC SOCIAL EVENT callback upon completion.
-
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_Achievements_Report\"
->
-> success: {*boolean*} whether or not the task succeeded.
->
-> achievement_id: {*string*} The unique name of the achievement.
+Description: This function requests the Apple GameCenter API to update
+
+the completion percentage of the given achievement. The function will
+
+not return any value but it will create a request that will trigger an
+
+ASYNC SOCIAL EVENT callback upon completion.
+
+
+
+Returns: N/A
+
+
+
+Triggers: ASYNC SOCIAL EVENT
+
+
+
+> type: \"GameCenter_Achievements_Report\"
+
+>
+
+> success: {*boolean*} whether or not the task succeeded.
+
+>
+
+> achievement_id: {*string*} The unique name of the achievement.
+
 
 
 > __:information_source: NOTE__ A note that can have some text, etc.
@@ -1010,15 +847,24 @@ replaces_this_function()
 
 ## GameCenter_Achievement_ResetAll
 
-Description: This function resets all previously earned/reported
-achievements. This function is for debug purposes only and should not be
-used in production, unless specifically required..
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_Achievements_ResetAll\"
->
-> success: {*boolean*} whether or not the task succeeded.
+Description: This function resets all previously earned/reported
+
+achievements. This function is for debug purposes only and should not be
+
+used in production, unless specifically required..
+
+
+
+Triggers: ASYNC SOCIAL EVENT
+
+
+
+> type: \"GameCenter_Achievements_ResetAll\"
+
+>
+
+> success: {*boolean*} whether or not the task succeeded.
+
 
 
 > __:information_source: NOTE__ A note that can have some text, etc.
@@ -1056,21 +902,36 @@ replaces_this_function()
 
 ## GameCenter_Achievement_Load
 
-Description: This function will load data from all the achievements the
-player has progressed on.
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_Achievements_Load\"
->
-> success: {*boolean*} whether or not the task succeeded.
->
-> data: {Array.[[AchievementJSON]{.underline}](#achievementjson)} A
-> **json formatted string** containing an array of
-> [[AchievementJSON]{.underline}](#achievementjson) information (can be
-> parsed into a struct using json_parse)
-
-##   {#section-5}
+Description: This function will load data from all the achievements the
+
+player has progressed on.
+
+
+
+Triggers: ASYNC SOCIAL EVENT
+
+
+
+> type: \"GameCenter_Achievements_Load\"
+
+>
+
+> success: {*boolean*} whether or not the task succeeded.
+
+>
+
+> data: {Array.[[AchievementJSON]{.underline}](#achievementjson)} A
+
+> **json formatted string** containing an array of
+
+> [[AchievementJSON]{.underline}](#achievementjson) information (can be
+
+> parsed into a struct using json_parse)
+
+
+
+##   {#section-5}
+
 
 
 > __:information_source: NOTE__ A note that can have some text, etc.
