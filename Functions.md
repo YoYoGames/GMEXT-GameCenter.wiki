@@ -578,12 +578,12 @@ This function requests the Apple GameCenter API to perform a conflict resolution
 ### Syntax
 
 ```gml
-GameCenter_SavedGames_ResolveConflict(conlfict_id, data)
+GameCenter_SavedGames_ResolveConflict(conflict_id, data)
 ```
 
 |Argument|Type|Description|
 |---|---|---|
-|conlfict_id|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The unique identifier of the conflict.|
+|conflict_id|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The unique identifier of the conflict.|
 |data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A string containing the data you want to save (note you can use JSON formatted string to store data)|
 
 ### Returns
@@ -593,7 +593,7 @@ GameCenter_SavedGames_ResolveConflict(conlfict_id, data)
 ### Example
 
 ```gml
-GameCenter_SavedGames_ResolveConflict(conlfict_id, data);
+GameCenter_SavedGames_ResolveConflict(conflict_id, data);
 ```
 
 ### Replaces
@@ -611,54 +611,23 @@ replaces_this_function()
 
 ## GameCenter_Leaderboard_Submit
 
-Description: This function requests the Apple GameCenter API to submit a
-
-score to a given leaderboard. The function will not return any value but
-
-it will create a request that will trigger an ASYNC SOCIAL EVENT
-
-callback when the task is resolved.
-
-
-
-Params:
-
-
+This function requests the Apple GameCenter API to submit a score to a given leaderboard. The function will not return any value but it will create a request that will trigger an ASYNC SOCIAL EVENT callback when the task is resolved.
 
 > *{string}* **leaderId**: the unique identifier of the leaderboard.
-
->
-
-> *{real}* **score**: the value to be submitted to the leaderboard
-
-> (remember that only the highest score value is displayed in the
-
-> leaderboard).
-
-
+> *{real}* **score**: the value to be submitted to the leaderboard (remember that only the highest score value is displayed in the leaderboard).
 
 Returns: N/A
 
-
-
 Triggers: ASYNC SOCIAL EVENT
-
-
 
 > type: \"GameCenter_Leaderboard_Submit\"
 
->
-
 > success: {*boolean*} whether or not the task succeeded.
-
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
 
 ### Syntax
 
 ```gml
-GameCenter_Leaderboard_Submit(id,score,context)
+GameCenter_Leaderboard_Submit(id, score, context)
 ```
 
 |Argument|Type|Description|
@@ -670,13 +639,12 @@ GameCenter_Leaderboard_Submit(id,score,context)
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_Leaderboard_Submit(id,score,context)
+GameCenter_Leaderboard_Submit(id, score, context);
 ```
 
 ### Replaces
@@ -693,8 +661,6 @@ replaces_this_function()
 ## GameCenter_Leaderboard_LoadGlobal
 
 
-
-> __:information_source: NOTE__ A note that can have some text, etc.
 
 ### Syntax
 
