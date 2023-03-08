@@ -34,6 +34,9 @@ GameCenter_PresentView_Default()
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -70,6 +73,9 @@ GameCenter_PresentView_Achievements();
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -112,6 +118,9 @@ GameCenter_PresentView_Achievement(achievement_id);
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -149,6 +158,9 @@ GameCenter_PresentView_Leaderboards();
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -185,6 +197,9 @@ GameCenter_PresentView_Leaderboard(id, timescope, playerscope);
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 # LocalPlayer Functions
@@ -225,6 +240,9 @@ GameCenter_LocalPlayer_Authenticate();
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -256,6 +274,9 @@ GameCenter_LocalPlayer_IsAuthenticated();
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -286,6 +307,9 @@ GameCenter_LocalPlayer_IsUnderage();
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -319,6 +343,9 @@ GameCenter_LocalPlayer_GetInfo();
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -350,6 +377,9 @@ GameCenter_LocalPlayer_IsMultiplayerGamingRestricted();
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -380,6 +410,9 @@ GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 # SavedGames Functions
@@ -425,6 +458,9 @@ GameCenter_SavedGames_Fetch();
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -472,6 +508,9 @@ GameCenter_SavedGames_Save(name, data);
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -512,6 +551,9 @@ GameCenter_SavedGames_Delete(name);
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -559,6 +601,9 @@ GameCenter_SavedGames_GetData(name);
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -601,6 +646,9 @@ GameCenter_SavedGames_ResolveConflict(conflict_id, data);
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 # Leaderboard Functions
@@ -653,6 +701,9 @@ GameCenter_Leaderboard_Submit(id, score, context);
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -692,6 +743,9 @@ GameCenter_Leaderboard_LoadGlobal(leaderboardID,timeScope,rangeStart,rangeEnd)
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -734,6 +788,9 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeE
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 # Achievement Functions
@@ -791,7 +848,7 @@ GameCenter_Achievement_Report(identifier,percent,showcompletionbanner)
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+> N/A
 
 
 ### Example
@@ -805,6 +862,9 @@ GameCenter_Achievement_Report(identifier,percent,showcompletionbanner)
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -860,6 +920,9 @@ GameCenter_Achievement_ResetAll()
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -928,6 +991,9 @@ GameCenter_Achievement_Load()
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 # MacOS Functions
 
@@ -972,6 +1038,9 @@ GameCenter_MacOS_RegisterCallbacks(please,do,NOT,call)
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -1010,6 +1079,9 @@ GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 # AccessPoint Functions
@@ -1052,6 +1124,9 @@ GameCenter_AccessPoint_SetActive(isActive)
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -1088,6 +1163,9 @@ GameCenter_AccessPoint_GetActive()
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -1128,6 +1206,9 @@ GameCenter_AccessPoint_SetLocation(pointlocation)
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -1164,6 +1245,9 @@ GameCenter_AccessPoint_GetLocation()
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -1202,6 +1286,9 @@ GameCenter_AccessPoint_IsPresentingGameCenter()
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -1238,6 +1325,9 @@ GameCenter_AccessPoint_IsVisible()
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -1278,6 +1368,9 @@ GameCenter_AccessPoint_SetShowHighlights(show)
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -1314,6 +1407,9 @@ GameCenter_AccessPoint_GetShowHighlights()
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
 <a id="top"></a>
@@ -1354,6 +1450,9 @@ GameCenter_AccessPoint_GetCoordinate(coordinate)
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -1393,6 +1492,9 @@ GameCenter_AccessPoint_PresentWithState(state)
 replaces_this_function()
 ```
 
+<br />
+<br />
+
 ---
 <a id="top"></a>
 <!-- Page HTML do not touch -->
@@ -1429,5 +1531,8 @@ GameCenter_AccessPoint_Present()
 ```gml
 replaces_this_function()
 ```
+
+<br />
+<br />
 
 ---
