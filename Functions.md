@@ -785,14 +785,49 @@ replaces_this_function()
 
 ## GameCenter_Leaderboard_LoadFriendsOnly
 
+This function loads the Friends data for the specified leaderboard IDs that Game Center uses.
 
+### Triggers
 
-> __:information_source: NOTE__ A note that can have some text, etc.
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Leaderboard_Load`
+
+|Key|Datatype|Description|
+|---|---|---|
+|type|String|"GameCenter_Leaderboard_Load"|
+|leaderboard_id|string|ID of the leaderboard|
+|id|double||
+|time_scope|double||
+|range_start|double||
+|range_end|double||
+|player_scope|double||
+|leaderboard_title|String||
+|leaderboard_group|String||
+|leaderboard_type|[GameCenter_Leaderboard_Type](Constants.md#gamecenter_leaderboard_type)||
+|leaderboard_start_date|double||
+|leaderboard_next_start_date|double||
+|leaderboard_duration|double||
+|success|double|the **error_\*** are only present if **success** is `false` (async response will not have any other members in that case)|
+|error_code|double||
+|error_message|string||
+|total_players_count|double||
+|local_context|double||
+|local_date|double||
+|local_rank|double||
+|local_score|double||
+|local_formatted_score|string||
+|local_info|string||
+|entries|double|for the following **X** will take values from **0** to **entries-1**|
+|entry_context_X|double||
+|entry_date_X|double||
+|entry_rank_X|double||
+|entry_score_X|double||
+|entry_formatted_score_X|string||
+|entry_info_X|string||
 
 ### Syntax
 
 ```gml
-GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeEnd)
+GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, rangeEnd)
 ```
 
 |Argument|Type|Description|
@@ -807,11 +842,10 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeE
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
 
-
 ### Example
 
 ```gml
-GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID,timeScope,rangeStart,rangeEnd)
+GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, rangeEnd);
 ```
 
 ### Replaces
@@ -832,42 +866,21 @@ replaces_this_function()
 
 ## GameCenter_Achievement_Report
 
-Description: This function requests the Apple GameCenter API to update
+This function requests the Apple GameCenter API to update the completion percentage of the given achievement. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback upon completion.
 
-the completion percentage of the given achievement. The function will
+### Triggers
 
-not return any value but it will create a request that will trigger an
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Achievements_Report`
 
-ASYNC SOCIAL EVENT callback upon completion.
-
-
-
-Returns: N/A
-
-
-
-Triggers: ASYNC SOCIAL EVENT
-
-
-
-> type: \"GameCenter_Achievements_Report\"
-
->
-
-> success: {*boolean*} whether or not the task succeeded.
-
->
-
-> achievement_id: {*string*} The unique name of the achievement.
-
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+|Key|Datatype|Description|
+|---|---|---|
+|success|boolean|Whether or not the task succeeded.|
+|achievement_id|string|The unique name of the achievement.|
 
 ### Syntax
 
 ```gml
-GameCenter_Achievement_Report(identifier,percent,showcompletionbanner)
+GameCenter_Achievement_Report(identifier, percent, showcompletionbanner)
 ```
 
 |Argument|Type|Description|
@@ -881,11 +894,10 @@ GameCenter_Achievement_Report(identifier,percent,showcompletionbanner)
 
 > N/A
 
-
 ### Example
 
 ```gml
-GameCenter_Achievement_Report(identifier,percent,showcompletionbanner)
+GameCenter_Achievement_Report(identifier, percent, showcompletionbanner);
 ```
 
 ### Replaces
@@ -904,36 +916,21 @@ replaces_this_function()
 
 ## GameCenter_Achievement_ResetAll
 
-Description: This function resets all previously earned/reported
+This function resets all previously earned/reported achievements. This function is for debug purposes only and should not be used in production, unless specifically required..
 
-achievements. This function is for debug purposes only and should not be
+### Triggers
 
-used in production, unless specifically required..
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Achievements_ResetAll`
 
-
-
-Triggers: ASYNC SOCIAL EVENT
-
-
-
-> type: \"GameCenter_Achievements_ResetAll\"
-
->
-
-> success: {*boolean*} whether or not the task succeeded.
-
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+|Key|Datatype|Description|
+|---|---|---|
+|success|boolean|Whether or not the task succeeded.|
 
 ### Syntax
 
 ```gml
 GameCenter_Achievement_ResetAll()
 ```
-
-
-
 
 ### Returns
 
@@ -943,7 +940,7 @@ GameCenter_Achievement_ResetAll()
 ### Example
 
 ```gml
-GameCenter_Achievement_ResetAll()
+GameCenter_Achievement_ResetAll();
 ```
 
 ### Replaces
@@ -962,39 +959,16 @@ replaces_this_function()
 
 ## GameCenter_Achievement_Load
 
-Description: This function will load data from all the achievements the
+This function will load data from all the achievements the player has progressed on.
 
-player has progressed on.
+### Triggers
 
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Achievements_Load`
 
-
-Triggers: ASYNC SOCIAL EVENT
-
-
-
-> type: \"GameCenter_Achievements_Load\"
-
->
-
-> success: {*boolean*} whether or not the task succeeded.
-
->
-
-> data: {Array.[[AchievementJSON]{.underline}](#achievementjson)} A
-
-> **json formatted string** containing an array of
-
-> [[AchievementJSON]{.underline}](#achievementjson) information (can be
-
-> parsed into a struct using json_parse)
-
-
-
-##   {#section-5}
-
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+|Key|Datatype|Description|
+|---|---|---|
+|success|boolean|Whether or not the task succeeded.|
+|data|Array.[AchievementJSON](JSON_Structs#achievementjson)|A **JSON formatted string** containing an array of [AchievementJSON](JSON_Structs#achievementjson) information (can be parsed into a struct using [json_parse](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm))|
 
 ### Syntax
 
@@ -1002,18 +976,14 @@ Triggers: ASYNC SOCIAL EVENT
 GameCenter_Achievement_Load()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_Achievement_Load()
+GameCenter_Achievement_Load();
 ```
 
 ### Replaces
@@ -1036,12 +1006,10 @@ replaces_this_function()
 
 
 
-> __:information_source: NOTE__ A note that can have some text, etc.
-
 ### Syntax
 
 ```gml
-GameCenter_MacOS_RegisterCallbacks(please,do,NOT,call)
+GameCenter_MacOS_RegisterCallbacks(please, do, NOT, call)
 ```
 
 |Argument|Type|Description|
@@ -1051,16 +1019,14 @@ GameCenter_MacOS_RegisterCallbacks(please,do,NOT,call)
 |NOT|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
 |call|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
 
-
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
 
-
 ### Example
 
 ```gml
-GameCenter_MacOS_RegisterCallbacks(please,do,NOT,call)
+GameCenter_MacOS_RegisterCallbacks(please, do, NOT, call);
 ```
 
 ### Replaces
@@ -1093,11 +1059,9 @@ GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
 |---|---|---|
 |result_of_window_handle|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
 
-
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
 
 ### Example
 
@@ -1123,9 +1087,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_SetActive
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+Set a boolean value that determines whether to display the access point.
 
 ### Syntax
 
@@ -1135,18 +1097,16 @@ GameCenter_AccessPoint_SetActive(isActive)
 
 |Argument|Type|Description|
 |---|---|---|
-|isActive|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-
+|isActive|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the access point should be active.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_AccessPoint_SetActive(isActive)
+GameCenter_AccessPoint_SetActive(isActive);
 ```
 
 ### Replaces
@@ -1165,9 +1125,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_GetActive
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+Get a boolean value that determines whether to display the access point.
 
 ### Syntax
 
@@ -1175,18 +1133,14 @@ replaces_this_function()
 GameCenter_AccessPoint_GetActive()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Whether the access point is active.
 
 ### Example
 
 ```gml
-GameCenter_AccessPoint_GetActive()
+GameCenter_AccessPoint_GetActive();
 ```
 
 ### Replaces
@@ -1205,9 +1159,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_SetLocation
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+Set the corner of the screen to display the access point.
 
 ### Syntax
 
@@ -1217,18 +1169,16 @@ GameCenter_AccessPoint_SetLocation(pointlocation)
 
 |Argument|Type|Description|
 |---|---|---|
-|pointlocation|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-
+|pointlocation|[GameCenter_AccessPoint_Location](Constants#gamecenter_accesspoint_location)|The corner of the screen to display the access point.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_AccessPoint_SetLocation(pointlocation)
+GameCenter_AccessPoint_SetLocation(pointlocation);
 ```
 
 ### Replaces
@@ -1247,9 +1197,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_GetLocation
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+Get the corner of the screen to display the access point.
 
 ### Syntax
 
@@ -1257,18 +1205,14 @@ replaces_this_function()
 GameCenter_AccessPoint_GetLocation()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [GameCenter_AccessPoint_Location](Constants#gamecenter_accesspoint_location)
 
 ### Example
 
 ```gml
-GameCenter_AccessPoint_GetLocation()
+GameCenter_AccessPoint_GetLocation();
 ```
 
 ### Replaces
@@ -1287,9 +1231,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_IsPresentingGameCenter
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+A boolean value that indicates whether the game is presenting the Game Center dashboard.
 
 ### Syntax
 
@@ -1297,18 +1239,14 @@ replaces_this_function()
 GameCenter_AccessPoint_IsPresentingGameCenter()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 ### Example
 
 ```gml
-GameCenter_AccessPoint_IsPresentingGameCenter()
+GameCenter_AccessPoint_IsPresentingGameCenter();
 ```
 
 ### Replaces
@@ -1327,9 +1265,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_IsVisible
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+A boolean value that indicates whether the access point is visible.
 
 ### Syntax
 
@@ -1337,13 +1273,9 @@ replaces_this_function()
 GameCenter_AccessPoint_IsVisible()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 ### Example
 
@@ -1367,9 +1299,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_SetShowHighlights
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+Set A boolean value that indicates whether to display highlights for achievements and current ranks for leaderboards.
 
 ### Syntax
 
@@ -1379,13 +1309,11 @@ GameCenter_AccessPoint_SetShowHighlights(show)
 
 |Argument|Type|Description|
 |---|---|---|
-|show|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-
+|show|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to display highlights for achievements and current ranks for leaderboards.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
@@ -1409,9 +1337,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_GetShowHighlights
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+Get a boolean value that indicates whether to display highlights for achievements and current ranks for leaderboards.
 
 ### Syntax
 
@@ -1419,13 +1345,9 @@ replaces_this_function()
 GameCenter_AccessPoint_GetShowHighlights()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 ### Example
 
@@ -1449,9 +1371,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_GetCoordinate
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+Get information on the frame of the access point in screen coordinates.
 
 ### Syntax
 
@@ -1461,18 +1381,16 @@ GameCenter_AccessPoint_GetCoordinate(coordinate)
 
 |Argument|Type|Description|
 |---|---|---|
-|coordinate|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-
+|coordinate|[GameCenter_AccessPoint_Coordinate](Constants#gamecenter_accesspoint_coordinate)|The type of coordinate to get.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) The value of the requested coordinate.
 
 ### Example
 
 ```gml
-GameCenter_AccessPoint_GetCoordinate(coordinate)
+GameCenter_AccessPoint_GetCoordinate(coordinate);
 ```
 
 ### Replaces
@@ -1491,9 +1409,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_PresentWithState
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+This function displays the Game Center dashboard in the specified state.
 
 ### Syntax
 
@@ -1503,18 +1419,16 @@ GameCenter_AccessPoint_PresentWithState(state)
 
 |Argument|Type|Description|
 |---|---|---|
-|state|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-
+|state|[GameCenter_AccessPoint_State](Constants#gamecenter_accesspoint_state)|The state in which to display the dashboard.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_AccessPoint_PresentWithState(state)
+GameCenter_AccessPoint_PresentWithState(state);
 ```
 
 ### Replaces
@@ -1533,9 +1447,7 @@ replaces_this_function()
 
 ## GameCenter_AccessPoint_Present
 
-
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+This function displays the Game Center dashboard.
 
 ### Syntax
 
@@ -1543,18 +1455,14 @@ replaces_this_function()
 GameCenter_AccessPoint_Present()
 ```
 
-
-
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_AccessPoint_Present()
+GameCenter_AccessPoint_Present();
 ```
 
 ### Replaces
