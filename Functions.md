@@ -328,8 +328,7 @@ GameCenter_LocalPlayer_GetInfo()
 
 ### Returns
 
-> [PlayerJSON](JSON_Structs.md#playerjson) A **JSON formatted string** containing player information.
-
+> [PlayerJSON](JSON_Structs#playerjson) A **JSON formatted string** containing player information.
 
 ### Example
 
@@ -353,7 +352,7 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_IsMultiplayerGamingRestricted
 
-
+This function returns whether multiplayer gaming is restricted or not.
 
 ### Syntax
 
@@ -387,7 +386,7 @@ replaces_this_function()
 
 ## GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted
 
-
+This function returns whether personalized communication is restricted or not.
 
 ### Syntax
 
@@ -423,19 +422,16 @@ replaces_this_function()
 
 ## GameCenter_SavedGames_Fetch
 
-This function requests the Apple GameCenter API to fetch all the existing saved slots. The function will not return any value but it will create a request that will trigger an ASYNC SOCIAL EVENT callback when the task is resolved.
+This function requests the Apple GameCenter API to fetch all the existing saved slots. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
 ### Triggers
 
 > [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_Fetch`
 
-> success: {*boolean*} whether or not the task succeeded.
-
->
-
-> slots: {string} **json formatted** string with an **array** of
-
-> [[SlotJSON]{.underline}](#slotjson).
+|Key|Datatype|Description|
+|---|---|---|
+|success|boolean|Whether or not the task succeeded.|
+|slots|string|**JSON formatted** string with an **array** of [SlotJSON](JSON_Structs#slotjson)|
 
 ### Syntax
 
@@ -477,9 +473,9 @@ This function requests the Apple GameCenter API to save a data string to a save 
 
 |Key|Type|Description|
 |---|---|---|
-|success|{*boolean*}|Whether or not the task succeeded.|
-|name||the unique identifier of the save game slot.|
-|slot|{string}|**json formatted** string following the [SlotJSON](JSON_Structs.md#slotjson) structure.|
+|success|boolean|Whether or not the task succeeded.|
+|name|real|the unique identifier of the save game slot.|
+|slot|string|**json formatted** string following the [SlotJSON](JSON_Structs.md#slotjson) structure.|
 
 ### Syntax
 
@@ -524,7 +520,9 @@ This function requests the Apple GameCenter API to delete an existing save slot 
 
 > [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_Delete`
 
-> success: {*boolean*} whether or not the task succeeded.
+|Key|Datatype|Description|
+|---|---|---|
+|success|boolean|Whether or not the task succeeded.|
 
 ### Syntax
 
@@ -568,7 +566,9 @@ This function requests the Apple GameCenter API to get the data string saved ins
 
 > [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_GetData`
 
-> success: {*boolean*} whether or not the task succeeded.
+|Key|Datatype|Description|
+|---|---|---|
+|success|boolean|Whether or not the task succeeded.|
 
 **\<if successful\>**
 
@@ -583,7 +583,6 @@ GameCenter_SavedGames_GetData(name)
 |Argument|Type|Description|
 |---|---|---|
 |name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique identifier of the save game slot.|
-
 
 ### Returns
 
@@ -619,8 +618,8 @@ This function requests the Apple GameCenter API to perform a conflict resolution
 
 |Key|Datatype|Description|
 |---|---|---|
-|success|{*boolean*}|Whether or not the task succeeded.|
-|conflict_ind|{*real*}|The unique identification index of the resolved conflict.|
+|success|boolean|Whether or not the task succeeded.|
+|conflict_ind|real|The unique identification index of the resolved conflict.|
 
 ### Syntax
 
@@ -667,7 +666,9 @@ This function requests the Apple GameCenter API to submit a score to a given lea
 
 > [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Leaderboard_Submit`
 
-> success: {*boolean*} whether or not the task succeeded.
+|Key|Datatype|Description|
+|---|---|---|
+|success|boolean|Whether or not the task succeeded.|
 
 ### Syntax
 
@@ -837,7 +838,6 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, ran
 |rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 |rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
-
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
@@ -978,7 +978,7 @@ GameCenter_Achievement_Load()
 
 ### Returns
 
-> N/A
+> 
 
 ### Example
 
