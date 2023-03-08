@@ -45,6 +45,8 @@
 |GameCenter_AccessPoint_State_Dashboard|4||
 |GameCenter_AccessPoint_State_LocalPlayerFriendsList|5||
 
+## GameCenter_Leaderboard_Type
+
 |Constant|Value|Description|
 |---|---|---|
 |GameCenter_Leaderboard_Type_Classic|0||

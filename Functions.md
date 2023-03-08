@@ -617,8 +617,10 @@ This function requests the Apple GameCenter API to perform a conflict resolution
 
 > [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_ResolveConflict`
 
-> success: {*boolean*} whether or not the task succeeded.
-> conflict_ind: {*real*} the unique identification index of the resolved conflict.
+|Key|Datatype|Description|
+|---|---|---|
+|success|{*boolean*}|Whether or not the task succeeded.|
+|conflict_ind|{*real*}|The unique identification index of the resolved conflict.|
 
 ### Syntax
 
@@ -659,16 +661,11 @@ replaces_this_function()
 
 ## GameCenter_Leaderboard_Submit
 
-This function requests the Apple GameCenter API to submit a score to a given leaderboard. The function will not return any value but it will create a request that will trigger an ASYNC SOCIAL EVENT callback when the task is resolved.
+This function requests the Apple GameCenter API to submit a score to a given leaderboard. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
-> *{string}* **leaderId**: the unique identifier of the leaderboard.
-> *{real}* **score**: the value to be submitted to the leaderboard (remember that only the highest score value is displayed in the leaderboard).
+### Triggers
 
-Returns: N/A
-
-Triggers: ASYNC SOCIAL EVENT
-
-> type: \"GameCenter_Leaderboard_Submit\"
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Leaderboard_Submit`
 
 > success: {*boolean*} whether or not the task succeeded.
 
@@ -680,10 +677,9 @@ GameCenter_Leaderboard_Submit(id, score, context)
 
 |Argument|Type|Description|
 |---|---|---|
-|id|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|score|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|id|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique identifier of the leaderboard.|
+|score|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to be submitted to the leaderboard (remember that only the highest score value is displayed in the leaderboard).|
 |context|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-
 
 ### Returns
 
@@ -711,12 +707,49 @@ replaces_this_function()
 
 ## GameCenter_Leaderboard_LoadGlobal
 
+This function loads the leaderboard's global data for the specified leaderboard IDs that Game Center uses.
 
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Leaderboard_Load`
+
+|Key|Datatype|Description|
+|---|---|---|
+|type|String|"GameCenter_Leaderboard_Load"|
+|leaderboard_id|String|ID of the leaderboard|
+|id|double||
+|time_scope|double||
+|range_start|double||
+|range_end|double||
+|player_scope|double||
+|leaderboard_title|String||
+|leaderboard_group|String||
+|leaderboard_type|[GameCenter_Leaderboard_Type](Constants.md#gamecenter_leaderboard_type)||
+|leaderboard_start_date|double||
+|leaderboard_next_start_date|double||
+|leaderboard_duration|double||
+|success|double|the **error_\*** are only present if **success** is `false` (async response will not have any other members in that case)|
+|error_code|double||
+|error_message|string||
+|total_players_count|double||
+|local_context|double||
+|local_date|double||
+|local_rank|double||
+|local_score|double||
+|local_formatted_score|string||
+|local_info|string||
+|entries|double|for the following **X** will take values from **0** to **entries-1**|
+|entry_context_X|double||
+|entry_date_X|double||
+|entry_rank_X|double||
+|entry_score_X|double||
+|entry_formatted_score_X|string||
+|entry_info_X|string||
 
 ### Syntax
 
 ```gml
-GameCenter_Leaderboard_LoadGlobal(leaderboardID,timeScope,rangeStart,rangeEnd)
+GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart,rangeEnd)
 ```
 
 |Argument|Type|Description|
@@ -726,16 +759,14 @@ GameCenter_Leaderboard_LoadGlobal(leaderboardID,timeScope,rangeStart,rangeEnd)
 |rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 |rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
-
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
-
+> N/A
 
 ### Example
 
 ```gml
-GameCenter_Leaderboard_LoadGlobal(leaderboardID,timeScope,rangeStart,rangeEnd)
+GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart, rangeEnd);
 ```
 
 ### Replaces
