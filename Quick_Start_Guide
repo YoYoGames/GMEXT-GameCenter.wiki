@@ -50,7 +50,7 @@ The player information after being parsed into a struct contains a lot of detail
 
 ## Leaderboards
 
-One of the features provided by Apple GameCenter API is creation of and the interaction with leaderboards. Leaderboards can be created using the Apple Developer Dashboard (see [Setup](Setup)) and you can view them and submit values to them during runtime.
+One of the features provided by Apple GameCenter API is the creation of and the interaction with leaderboards. Leaderboards can be created using the Apple Developer Dashboard (see [Setup](Setup)) and you can view them and submit values to them during runtime.
 
 ### Function Mappings
 
@@ -91,7 +91,7 @@ This function works asynchronously and triggers an [Async Social Event](https://
 // help of one of two functions:
 
 // Show a single leaderboard (GameCenter_PresentView_Leaderboard)
-GameCenter_PresentView_Leaderboard(leaderboardId, timeScope, playerScore);
+GameCenter_PresentView_Leaderboard(leaderboardId, timeScope, playerScope);
 
 // Show all the leaderboards
 GameCenter_PresentView_Leaderboards();

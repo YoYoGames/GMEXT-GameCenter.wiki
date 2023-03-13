@@ -28,12 +28,6 @@ GameCenter_PresentView_Default()
 GameCenter_PresentView_Default()
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -71,7 +65,7 @@ GameCenter_PresentView_Achievements();
 ### Replaces
 
 ```gml
-replaces_this_function()
+achievement_show_achievements()
 ```
 
 <br />
@@ -84,7 +78,7 @@ replaces_this_function()
 
 ## GameCenter_PresentView_Achievement
 
-This function displays the Apple GameCenter achievement overlay screen with the information of the specified achievement. This overlay will trigger an ASYNC SOCIAL EVENT when closed.
+This function displays the Apple GameCenter achievement overlay screen with the information of the specified achievement. This overlay will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
 Returns: N/A
 
@@ -110,12 +104,6 @@ GameCenter_PresentView_Achievement(achievement_id)
 
 ```gml
 GameCenter_PresentView_Achievement(achievement_id);
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -155,7 +143,7 @@ GameCenter_PresentView_Leaderboards();
 ### Replaces
 
 ```gml
-replaces_this_function()
+achievement_show_leaderboards()
 ```
 
 <br />
@@ -190,12 +178,6 @@ GameCenter_PresentView_Leaderboard(id, timescope, playerscope)
 
 ```gml
 GameCenter_PresentView_Leaderboard(id, timescope, playerscope);
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -237,7 +219,7 @@ GameCenter_LocalPlayer_Authenticate();
 ### Replaces
 
 ```gml
-replaces_this_function()
+achievement_login()
 ```
 
 <br />
@@ -271,7 +253,7 @@ GameCenter_LocalPlayer_IsAuthenticated();
 ### Replaces
 
 ```gml
-replaces_this_function()
+achievement_login_status()
 ```
 
 <br />
@@ -302,12 +284,6 @@ GameCenter_LocalPlayer_IsUnderage()
 GameCenter_LocalPlayer_IsUnderage();
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -334,12 +310,6 @@ GameCenter_LocalPlayer_GetInfo()
 
 ```gml
 GameCenter_LocalPlayer_GetInfo();
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -370,12 +340,6 @@ GameCenter_LocalPlayer_IsMultiplayerGamingRestricted()
 GameCenter_LocalPlayer_IsMultiplayerGamingRestricted();
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -402,12 +366,6 @@ GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
 
 ```gml
 GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -447,12 +405,6 @@ GameCenter_SavedGames_Fetch();
 
 ```gml
 GameCenter_SavedGames_Fetch();
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -498,12 +450,6 @@ GameCenter_SavedGames_Save(name, data)
 GameCenter_SavedGames_Save(name, data);
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -542,12 +488,6 @@ GameCenter_SavedGames_Delete(name)
 
 ```gml
 GameCenter_SavedGames_Delete(name);
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -594,12 +534,6 @@ GameCenter_SavedGames_GetData(name)
 GameCenter_SavedGames_GetData(name);
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -640,12 +574,6 @@ GameCenter_SavedGames_ResolveConflict(conflict_id, data)
 
 ```gml
 GameCenter_SavedGames_ResolveConflict(conflict_id, data);
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -695,7 +623,7 @@ GameCenter_Leaderboard_Submit(id, score, context);
 ### Replaces
 
 ```gml
-replaces_this_function()
+achievement_post_score()
 ```
 
 <br />
@@ -770,12 +698,6 @@ GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart,rangeEnd)
 GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart, rangeEnd);
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -848,12 +770,6 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, ran
 GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, rangeEnd);
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -903,7 +819,7 @@ GameCenter_Achievement_Report(identifier, percent, showcompletionbanner);
 ### Replaces
 
 ```gml
-replaces_this_function()
+achievement_post()
 ```
 
 <br />
@@ -946,7 +862,7 @@ GameCenter_Achievement_ResetAll();
 ### Replaces
 
 ```gml
-replaces_this_function()
+achievement_reset()
 ```
 
 <br />
@@ -986,12 +902,6 @@ GameCenter_Achievement_Load()
 GameCenter_Achievement_Load();
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -1029,12 +939,6 @@ GameCenter_MacOS_RegisterCallbacks(please, do, NOT, call)
 GameCenter_MacOS_RegisterCallbacks(please, do, NOT, call);
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -1045,9 +949,9 @@ replaces_this_function()
 
 ## GameCenter_MacOS_SetWindowHandle
 
+This function passes the GameMaker window handle to the extension.
 
-
-> __:information_source: NOTE__ A note that can have some text, etc.
+On macOS we need to pass this to the extension before actually using any functionality, or else the extension won't show any GameCenter pop-ups.
 
 ### Syntax
 
@@ -1057,22 +961,16 @@ GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
 
 |Argument|Type|Description|
 |---|---|---|
-|result_of_window_handle|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
+|result_of_window_handle|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The result of a call to [`window_handle`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Cameras_And_Display/The_Game_Window/window_handle.htm)|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) `true` if successful or `false` if the window is undefined or the view controller is undefined
 
 ### Example
 
 ```gml
 GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -1109,12 +1007,6 @@ GameCenter_AccessPoint_SetActive(isActive)
 GameCenter_AccessPoint_SetActive(isActive);
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -1141,12 +1033,6 @@ GameCenter_AccessPoint_GetActive()
 
 ```gml
 GameCenter_AccessPoint_GetActive();
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -1181,12 +1067,6 @@ GameCenter_AccessPoint_SetLocation(pointlocation)
 GameCenter_AccessPoint_SetLocation(pointlocation);
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -1213,12 +1093,6 @@ GameCenter_AccessPoint_GetLocation()
 
 ```gml
 GameCenter_AccessPoint_GetLocation();
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -1249,12 +1123,6 @@ GameCenter_AccessPoint_IsPresentingGameCenter()
 GameCenter_AccessPoint_IsPresentingGameCenter();
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -1281,12 +1149,6 @@ GameCenter_AccessPoint_IsVisible()
 
 ```gml
 GameCenter_AccessPoint_IsVisible()
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -1321,12 +1183,6 @@ GameCenter_AccessPoint_SetShowHighlights(show)
 GameCenter_AccessPoint_SetShowHighlights(show)
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -1353,12 +1209,6 @@ GameCenter_AccessPoint_GetShowHighlights()
 
 ```gml
 GameCenter_AccessPoint_GetShowHighlights()
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
@@ -1393,12 +1243,6 @@ GameCenter_AccessPoint_GetCoordinate(coordinate)
 GameCenter_AccessPoint_GetCoordinate(coordinate);
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -1431,12 +1275,6 @@ GameCenter_AccessPoint_PresentWithState(state)
 GameCenter_AccessPoint_PresentWithState(state);
 ```
 
-### Replaces
-
-```gml
-replaces_this_function()
-```
-
 <br />
 <br />
 
@@ -1463,12 +1301,6 @@ GameCenter_AccessPoint_Present()
 
 ```gml
 GameCenter_AccessPoint_Present();
-```
-
-### Replaces
-
-```gml
-replaces_this_function()
 ```
 
 <br />
