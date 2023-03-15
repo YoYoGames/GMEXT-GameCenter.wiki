@@ -25,7 +25,7 @@ GameCenter_PresentView_Default()
 ### Example
 
 ```gml
-GameCenter_PresentView_Default()
+GameCenter_PresentView_Default();
 ```
 
 <br />
@@ -171,7 +171,7 @@ GameCenter_PresentView_Leaderboard(id, timescope, playerscope)
 ### Example
 
 ```gml
-GameCenter_PresentView_Leaderboard(id, timescope, playerscope);
+GameCenter_PresentView_Leaderboard("YYLeaderboard1", GameCenter_Leaderboard_TimeScope_AllTime, GameCenter_Leaderboard_PlayerScope_Global);
 ```
 
 <br />
@@ -273,7 +273,7 @@ GameCenter_LocalPlayer_IsUnderage()
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_IsUnderage();
+var _underage = GameCenter_LocalPlayer_IsUnderage();
 ```
 
 <br />
@@ -301,7 +301,8 @@ GameCenter_LocalPlayer_GetInfo()
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_GetInfo();
+var _json = GameCenter_LocalPlayer_GetInfo();
+var _player_info = json_parse(_json);
 ```
 
 <br />
@@ -329,7 +330,7 @@ GameCenter_LocalPlayer_IsMultiplayerGamingRestricted()
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_IsMultiplayerGamingRestricted();
+var _multiplayer_restricted = GameCenter_LocalPlayer_IsMultiplayerGamingRestricted();
 ```
 
 <br />
@@ -581,7 +582,8 @@ GameCenter_Leaderboard_Submit(id, score, context)
 ### Example
 
 ```gml
-GameCenter_Leaderboard_Submit(id, score, context);
+var _score = irandom(999);
+GameCenter_Leaderboard_Submit("YYLeaderboard2", _score);
 ```
 
 ### Replaces
@@ -605,13 +607,13 @@ This function loads the leaderboard's global data for the specified leaderboard 
 ### Syntax
 
 ```gml
-GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart,rangeEnd)
+GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart, rangeEnd)
 ```
 
 |Argument|Type|Description|
 |---|---|---|
-|leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|timeScope|[`GameCenter_Leaderboard_TimeScope`](Constants#gamecenter_leaderboard_timescope)|Description|
+|leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The ID of the leaderboard to load.|
+|timeScope|[`GameCenter_Leaderboard_TimeScope`](Constants#gamecenter_leaderboard_timescope)|The time scope to load (today, week or all time).|
 |rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 |rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
@@ -649,8 +651,8 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, ran
 
 |Argument|Type|Description|
 |---|---|---|
-|leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|timeScope|[`GameCenter_Leaderboard_TimeScope`](Constants#gamecenter_leaderboard_timescope)|Description|
+|leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The ID of the leaderboard to load.|
+|timeScope|[`GameCenter_Leaderboard_TimeScope`](Constants#gamecenter_leaderboard_timescope)|The time scope to load (today, week or all time).tion|
 |rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 |rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
@@ -665,7 +667,7 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, ran
 ### Example
 
 ```gml
-GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, rangeEnd);
+GameCenter_Leaderboard_LoadFriendsOnly("YYLeaderboard1", GameCenter_Leaderboard_TimeScope_AllTime, 1, 5);
 ```
 
 <br />
@@ -690,9 +692,9 @@ GameCenter_Achievement_Report(identifier, percent, showcompletionbanner)
 
 |Argument|Type|Description|
 |---|---|---|
-|identifier|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|percent|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-|showcompletionbanner|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|identifier|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The identifier for the achievement.|
+|percent|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The new completion percentage.|
+|showcompletionbanner|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to show the completion banner.|
 
 
 ### Returns
@@ -706,7 +708,7 @@ GameCenter_Achievement_Report(identifier, percent, showcompletionbanner)
 ### Example
 
 ```gml
-GameCenter_Achievement_Report(identifier, percent, showcompletionbanner);
+GameCenter_Achievement_Report("YYAchievement2", 100, true);
 ```
 
 ### Replaces
@@ -735,7 +737,7 @@ GameCenter_Achievement_ResetAll()
 
 ### Returns
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm) Description
+> N/A
 
 ### Triggers
 
