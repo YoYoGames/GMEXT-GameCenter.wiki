@@ -6,7 +6,7 @@
 
 ## GameCenter_PresentView_Default
 
-This function displays the general Apple GameCenter overlay screen with information on achievements and leaderboards. This overlay will trigger an ASYNC SOCIAL EVENT when closed.
+This function displays the general Apple GameCenter overlay screen with information on achievements and leaderboards. This overlay will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
 ### Syntax
 
@@ -20,7 +20,7 @@ GameCenter_PresentView_Default()
 
 ### Triggers:
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_PresentView_DidFinish`
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Events#gamecenter_presentview_didfinish)
 
 ### Example
 
@@ -40,12 +40,6 @@ GameCenter_PresentView_Default()
 
 This function displays the Apple GameCenter achievement overlay screen with all your achievement information. This overlay will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
-Returns: N/A
-
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_PresentView_DidFinish`
-
 ### Syntax
 
 ```gml
@@ -55,6 +49,10 @@ GameCenter_PresentView_Achievements();
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Events#gamecenter_presentview_didfinish)
 
 ### Example
 
@@ -80,12 +78,6 @@ achievement_show_achievements()
 
 This function displays the Apple GameCenter achievement overlay screen with the information of the specified achievement. This overlay will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
-Returns: N/A
-
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_PresentView_DidFinish`
-
 ### Syntax
 
 ```gml
@@ -99,6 +91,10 @@ GameCenter_PresentView_Achievement(achievement_id)
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Events#gamecenter_presentview_didfinish)
 
 ### Example
 
@@ -118,12 +114,6 @@ GameCenter_PresentView_Achievement(achievement_id);
 
 This function displays the Apple GameCenter achievement overlay screen with all your leaderboards information. This overlay will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
-Returns: N/A
-
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_PresentView_DidFinish`
-
 ### Syntax
 
 ```gml
@@ -133,6 +123,10 @@ GameCenter_PresentView_Leaderboards()
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Events#gamecenter_presentview_didfinish)
 
 ### Example
 
@@ -194,12 +188,6 @@ GameCenter_PresentView_Leaderboard(id, timescope, playerscope);
 
 This function requests the API for user authentication with GameCenter credentials. When using the Apple GameCenter extension you need to call this function before using any other functions. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback upon completion.
 
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Authenticate`
-
-success: {*boolean*} whether or not the task succeeded.
-
 ### Syntax
 
 ```gml
@@ -209,6 +197,10 @@ GameCenter_LocalPlayer_Authenticate()
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Authenticate`](Async_Events#gamecenter_authenticate)
 
 ### Example
 
@@ -232,7 +224,7 @@ achievement_login()
 
 ## GameCenter_LocalPlayer_IsAuthenticated
 
-This function checks if the current logged in user is authenticated or not.
+This function checks if the currently logged in user is authenticated or not.
 
 ### Syntax
 
@@ -247,7 +239,7 @@ GameCenter_LocalPlayer_IsAuthenticated()
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_IsAuthenticated();
+var _auth = GameCenter_LocalPlayer_IsAuthenticated();
 ```
 
 ### Replaces
@@ -266,7 +258,7 @@ achievement_login_status()
 
 ## GameCenter_LocalPlayer_IsUnderage
 
-This function checks if the current logged in user is underage or not.
+This function checks if the currently logged in user is underage or not.
 
 ### Syntax
 
@@ -365,7 +357,7 @@ GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
 ### Example
 
 ```gml
-GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
+GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted();
 ```
 
 <br />
@@ -382,15 +374,6 @@ GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
 
 This function requests the Apple GameCenter API to fetch all the existing saved slots. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_Fetch`
-
-|Key|Datatype|Description|
-|---|---|---|
-|success|boolean|Whether or not the task succeeded.|
-|slots|string|**JSON formatted** string with an **array** of [SlotJSON](JSON_Structs#slotjson)|
-
 ### Syntax
 
 ```gml
@@ -400,6 +383,10 @@ GameCenter_SavedGames_Fetch();
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_Fetch`](Async_Events#gamecenter_savedgames_fetch)
 
 ### Example
 
@@ -417,17 +404,7 @@ GameCenter_SavedGames_Fetch();
 
 ## GameCenter_SavedGames_Save
 
-This function requests the Apple GameCenter API to save a data string to a save slot, if the slot doesn't exist it gets created (if it exists data is overwritten). The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
-
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_Save`
-
-|Key|Type|Description|
-|---|---|---|
-|success|boolean|Whether or not the task succeeded.|
-|name|real|the unique identifier of the save game slot.|
-|slot|string|**json formatted** string following the [SlotJSON](JSON_Structs.md#slotjson) structure.|
+This function requests the Apple GameCenter API to save a data string to a save slot. If the slot doesn't exist it gets created (if it exists data is overwritten). The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
 ### Syntax
 
@@ -443,6 +420,10 @@ GameCenter_SavedGames_Save(name, data)
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_Save`](Async_Events.#GameCenter_SavedGames_Save)
 
 ### Example
 
@@ -460,15 +441,7 @@ GameCenter_SavedGames_Save(name, data);
 
 ## GameCenter_SavedGames_Delete
 
-This function requests the Apple GameCenter API to delete an existing save slot with the given name. The function will not return any value but it will create a request that will trigger an ASYNC SOCIAL EVENT callback when the task is resolved.
-
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_Delete`
-
-|Key|Datatype|Description|
-|---|---|---|
-|success|boolean|Whether or not the task succeeded.|
+This function requests the Apple GameCenter API to delete an existing save slot with the given name. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
 ### Syntax
 
@@ -483,6 +456,10 @@ GameCenter_SavedGames_Delete(name)
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_Delete`](Async_Events#gamecenter_savedgames_delete)
 
 ### Example
 
@@ -502,18 +479,6 @@ GameCenter_SavedGames_Delete(name);
 
 This function requests the Apple GameCenter API to get the data string saved inside a given save slot. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_GetData`
-
-|Key|Datatype|Description|
-|---|---|---|
-|success|boolean|Whether or not the task succeeded.|
-
-**\<if successful\>**
-
-> data: {*string*} the data stored inside the save slot.
-
 ### Syntax
 
 ```gml
@@ -527,6 +492,10 @@ GameCenter_SavedGames_GetData(name)
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_GetData`](Async_Events#gamecenter_savedgames_getdata)
 
 ### Example
 
@@ -546,15 +515,6 @@ GameCenter_SavedGames_GetData(name);
 
 This function requests the Apple GameCenter API to perform a conflict resolution given a conflict id. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_SavedGames_ResolveConflict`
-
-|Key|Datatype|Description|
-|---|---|---|
-|success|boolean|Whether or not the task succeeded.|
-|conflict_ind|real|The unique identification index of the resolved conflict.|
-
 ### Syntax
 
 ```gml
@@ -564,11 +524,15 @@ GameCenter_SavedGames_ResolveConflict(conflict_id, data)
 |Argument|Type|Description|
 |---|---|---|
 |conflict_id|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The unique identifier of the conflict.|
-|data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A string containing the data you want to save (note you can use JSON formatted string to store data)|
+|data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A string containing the data you want to save (note that you can use a JSON formatted string to store data)|
 
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_ResolveConflict`](Async_Events#gamecenter_savedgames_resolveconflict)
 
 ### Example
 
@@ -590,14 +554,6 @@ GameCenter_SavedGames_ResolveConflict(conflict_id, data);
 
 This function requests the Apple GameCenter API to submit a score to a given leaderboard. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback when the task is resolved.
 
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Leaderboard_Submit`
-
-|Key|Datatype|Description|
-|---|---|---|
-|success|boolean|Whether or not the task succeeded.|
-
 ### Syntax
 
 ```gml
@@ -613,6 +569,14 @@ GameCenter_Leaderboard_Submit(id, score, context)
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Leaderboard_Submit`
+
+|Key|Datatype|Description|
+|---|---|---|
+|success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
 
 ### Example
 
@@ -638,43 +602,6 @@ achievement_post_score()
 
 This function loads the leaderboard's global data for the specified leaderboard IDs that Game Center uses.
 
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Leaderboard_Load`
-
-|Key|Datatype|Description|
-|---|---|---|
-|type|String|"GameCenter_Leaderboard_Load"|
-|leaderboard_id|String|ID of the leaderboard|
-|id|double||
-|time_scope|double||
-|range_start|double||
-|range_end|double||
-|player_scope|double||
-|leaderboard_title|String||
-|leaderboard_group|String||
-|leaderboard_type|[GameCenter_Leaderboard_Type](Constants.md#gamecenter_leaderboard_type)||
-|leaderboard_start_date|double||
-|leaderboard_next_start_date|double||
-|leaderboard_duration|double||
-|success|double|the **error_\*** are only present if **success** is `false` (async response will not have any other members in that case)|
-|error_code|double||
-|error_message|string||
-|total_players_count|double||
-|local_context|double||
-|local_date|double||
-|local_rank|double||
-|local_score|double||
-|local_formatted_score|string||
-|local_info|string||
-|entries|double|for the following **X** will take values from **0** to **entries-1**|
-|entry_context_X|double||
-|entry_date_X|double||
-|entry_rank_X|double||
-|entry_score_X|double||
-|entry_formatted_score_X|string||
-|entry_info_X|string||
-
 ### Syntax
 
 ```gml
@@ -684,18 +611,22 @@ GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart,rangeEnd)
 |Argument|Type|Description|
 |---|---|---|
 |leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|timeScope|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|timeScope|[`GameCenter_Leaderboard_TimeScope`](Constants#gamecenter_leaderboard_timescope)|Description|
 |rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 |rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
 ### Returns
 
-> N/A
+> Async Operation ID or [`GameCenter_Invalid`](Constants#gamecenter_invalid)
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Leaderboard_Load`](Async_Events#gamecenter_leaderboard_load)
 
 ### Example
 
 ```gml
-GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart, rangeEnd);
+GameCenter_Leaderboard_LoadGlobal("YYLeaderboard2", GameCenter_Leaderboard_TimeScope_AllTime, 1, 5);
 ```
 
 <br />
@@ -710,43 +641,6 @@ GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart, rangeEnd
 
 This function loads the Friends data for the specified leaderboard IDs that Game Center uses.
 
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Leaderboard_Load`
-
-|Key|Datatype|Description|
-|---|---|---|
-|type|String|"GameCenter_Leaderboard_Load"|
-|leaderboard_id|string|ID of the leaderboard|
-|id|double||
-|time_scope|double||
-|range_start|double||
-|range_end|double||
-|player_scope|double||
-|leaderboard_title|String||
-|leaderboard_group|String||
-|leaderboard_type|[GameCenter_Leaderboard_Type](Constants.md#gamecenter_leaderboard_type)||
-|leaderboard_start_date|double||
-|leaderboard_next_start_date|double||
-|leaderboard_duration|double||
-|success|double|the **error_\*** are only present if **success** is `false` (async response will not have any other members in that case)|
-|error_code|double||
-|error_message|string||
-|total_players_count|double||
-|local_context|double||
-|local_date|double||
-|local_rank|double||
-|local_score|double||
-|local_formatted_score|string||
-|local_info|string||
-|entries|double|for the following **X** will take values from **0** to **entries-1**|
-|entry_context_X|double||
-|entry_date_X|double||
-|entry_rank_X|double||
-|entry_score_X|double||
-|entry_formatted_score_X|string||
-|entry_info_X|string||
-
 ### Syntax
 
 ```gml
@@ -756,13 +650,17 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, ran
 |Argument|Type|Description|
 |---|---|---|
 |leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|timeScope|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|timeScope|[`GameCenter_Leaderboard_TimeScope`](Constants#gamecenter_leaderboard_timescope)|Description|
 |rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 |rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
 
 ### Returns
 
 > [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Leaderboard_Load`](Async_Events#gamecenter_leaderboard_load)
 
 ### Example
 
@@ -784,15 +682,6 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, ran
 
 This function requests the Apple GameCenter API to update the completion percentage of the given achievement. The function will not return any value but it will create a request that will trigger an [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback upon completion.
 
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Achievements_Report`
-
-|Key|Datatype|Description|
-|---|---|---|
-|success|boolean|Whether or not the task succeeded.|
-|achievement_id|string|The unique name of the achievement.|
-
 ### Syntax
 
 ```gml
@@ -809,6 +698,10 @@ GameCenter_Achievement_Report(identifier, percent, showcompletionbanner)
 ### Returns
 
 > N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievements_Report`](Async_Events#gamecenter_achievements_report)
 
 ### Example
 
@@ -832,15 +725,7 @@ achievement_post()
 
 ## GameCenter_Achievement_ResetAll
 
-This function resets all previously earned/reported achievements. This function is for debug purposes only and should not be used in production, unless specifically required..
-
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Achievements_ResetAll`
-
-|Key|Datatype|Description|
-|---|---|---|
-|success|boolean|Whether or not the task succeeded.|
+This function resets all previously earned/reported achievements. This function is for debug purposes only and should not be used in production, unless specifically required.
 
 ### Syntax
 
@@ -852,6 +737,9 @@ GameCenter_Achievement_ResetAll()
 
 > [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm) Description
 
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievements_ResetAll`](Async_Events#gamecenter_achievements_resetall)
 
 ### Example
 
@@ -877,15 +765,6 @@ achievement_reset()
 
 This function will load data from all the achievements the player has progressed on.
 
-### Triggers
-
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Achievements_Load`
-
-|Key|Datatype|Description|
-|---|---|---|
-|success|boolean|Whether or not the task succeeded.|
-|data|Array.[AchievementJSON](JSON_Structs#achievementjson)|A **JSON formatted string** containing an array of [AchievementJSON](JSON_Structs#achievementjson) information (can be parsed into a struct using [json_parse](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm))|
-
 ### Syntax
 
 ```gml
@@ -894,7 +773,11 @@ GameCenter_Achievement_Load()
 
 ### Returns
 
-> 
+> N/A
+
+### Triggers
+
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievements_Load`](Async_Events#gamecenter_achievements_load)
 
 ### Example
 
@@ -931,7 +814,7 @@ GameCenter_MacOS_RegisterCallbacks(please, do, NOT, call)
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+> N/A
 
 ### Example
 
@@ -949,9 +832,9 @@ GameCenter_MacOS_RegisterCallbacks(please, do, NOT, call);
 
 ## GameCenter_MacOS_SetWindowHandle
 
-This function passes the GameMaker window handle to the extension.
+This function passes the GameMaker window handle, as returned by [`window_handle`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Cameras_And_Display/The_Game_Window/window_handle.htm), to the extension.
 
-On macOS we need to pass this to the extension before actually using any functionality, or else the extension won't show any GameCenter pop-ups.
+On MacOS we need to pass this to the extension before actually using any functionality, or else the extension won't show any GameCenter pop-ups.
 
 ### Syntax
 
@@ -970,7 +853,8 @@ GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
 ### Example
 
 ```gml
-GameCenter_MacOS_SetWindowHandle(result_of_window_handle)
+var _handle = window_handle();
+GameCenter_MacOS_SetWindowHandle(_handle);
 ```
 
 <br />
@@ -995,7 +879,7 @@ GameCenter_AccessPoint_SetActive(isActive)
 
 |Argument|Type|Description|
 |---|---|---|
-|isActive|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the access point should be active.|
+|isActive|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the access point should be active.|
 
 ### Returns
 
@@ -1004,7 +888,7 @@ GameCenter_AccessPoint_SetActive(isActive)
 ### Example
 
 ```gml
-GameCenter_AccessPoint_SetActive(isActive);
+GameCenter_AccessPoint_SetActive(true);
 ```
 
 <br />
@@ -1032,7 +916,7 @@ GameCenter_AccessPoint_GetActive()
 ### Example
 
 ```gml
-GameCenter_AccessPoint_GetActive();
+var _active = GameCenter_AccessPoint_GetActive();
 ```
 
 <br />
@@ -1064,7 +948,7 @@ GameCenter_AccessPoint_SetLocation(pointlocation)
 ### Example
 
 ```gml
-GameCenter_AccessPoint_SetLocation(pointlocation);
+GameCenter_AccessPoint_SetLocation(GameCenter_AccessPoint_Location_BottomLeading);
 ```
 
 <br />
@@ -1092,7 +976,17 @@ GameCenter_AccessPoint_GetLocation()
 ### Example
 
 ```gml
-GameCenter_AccessPoint_GetLocation();
+var _location = GameCenter_AccessPoint_GetLocation();
+switch(_location) {
+    case GameCenter_AccessPoint_Location_TopLeading:
+        break;
+    case GameCenter_AccessPoint_Location_TopTrailing:
+        break;
+    case GameCenter_AccessPoint_Location_BottomLeading:
+        break;
+    case GameCenter_AccessPoint_Location_BottomTrailing:
+        break;
+}
 ```
 
 <br />
@@ -1120,7 +1014,7 @@ GameCenter_AccessPoint_IsPresentingGameCenter()
 ### Example
 
 ```gml
-GameCenter_AccessPoint_IsPresentingGameCenter();
+var _presenting = GameCenter_AccessPoint_IsPresentingGameCenter();
 ```
 
 <br />
@@ -1148,7 +1042,7 @@ GameCenter_AccessPoint_IsVisible()
 ### Example
 
 ```gml
-GameCenter_AccessPoint_IsVisible()
+var _visible = GameCenter_AccessPoint_IsVisible();
 ```
 
 <br />
@@ -1161,7 +1055,7 @@ GameCenter_AccessPoint_IsVisible()
 
 ## GameCenter_AccessPoint_SetShowHighlights
 
-Set A boolean value that indicates whether to display highlights for achievements and current ranks for leaderboards.
+Set a boolean value that indicates whether to display highlights for achievements and current ranks for leaderboards.
 
 ### Syntax
 
@@ -1171,7 +1065,7 @@ GameCenter_AccessPoint_SetShowHighlights(show)
 
 |Argument|Type|Description|
 |---|---|---|
-|show|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to display highlights for achievements and current ranks for leaderboards.|
+|show|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to display highlights for achievements and current ranks for leaderboards.|
 
 ### Returns
 
@@ -1180,7 +1074,7 @@ GameCenter_AccessPoint_SetShowHighlights(show)
 ### Example
 
 ```gml
-GameCenter_AccessPoint_SetShowHighlights(show)
+GameCenter_AccessPoint_SetShowHighlights(true);
 ```
 
 <br />
@@ -1208,7 +1102,7 @@ GameCenter_AccessPoint_GetShowHighlights()
 ### Example
 
 ```gml
-GameCenter_AccessPoint_GetShowHighlights()
+var _highlights = GameCenter_AccessPoint_GetShowHighlights();
 ```
 
 <br />
@@ -1240,7 +1134,10 @@ GameCenter_AccessPoint_GetCoordinate(coordinate)
 ### Example
 
 ```gml
-GameCenter_AccessPoint_GetCoordinate(coordinate);
+var _origin = [
+    GameCenter_AccessPoint_GetCoordinate(GameCenter_AccessPoint_Coordinate_OriginX),
+    GameCenter_AccessPoint_GetCoordinate(GameCenter_AccessPoint_Coordinate_OriginY)
+];
 ```
 
 <br />
@@ -1272,7 +1169,7 @@ GameCenter_AccessPoint_PresentWithState(state)
 ### Example
 
 ```gml
-GameCenter_AccessPoint_PresentWithState(state);
+GameCenter_AccessPoint_PresentWithState(GameCenter_AccessPoint_State_Achievements);
 ```
 
 <br />
