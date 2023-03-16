@@ -51,7 +51,3 @@
 |---|---|---|
 |GameCenter_Leaderboard_Type_Classic|0||
 |GameCenter_Leaderboard_Type_Recurring|1||
-
-## GameCenter_Invalid
-
-|GameCenter_Invalid|-1|A value indicating an invalid result was returned.|

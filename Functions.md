@@ -343,7 +343,9 @@ var _multiplayer_restricted = GameCenter_LocalPlayer_IsMultiplayerGamingRestrict
 
 ## GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted
 
-This function returns whether personalized communication is restricted or not.
+A Boolean value that indicates whether the player can use personalized communication on the device.
+
+See: [`personalizedCommunicationRestricted`](https://developer.apple.com/documentation/gamekit/gklocalplayer/3547278-personalizedcommunicationrestric)
 
 ### Syntax
 
@@ -565,7 +567,7 @@ GameCenter_Leaderboard_Submit(id, score, context)
 |---|---|---|
 |id|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique identifier of the leaderboard.|
 |score|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to be submitted to the leaderboard (remember that only the highest score value is displayed in the leaderboard).|
-|context|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|context|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|**OPTIONAL** This parameter corresponds to the [`context`](https://developer.apple.com/documentation/gamekit/gkscore/1399250-context?language=objc) parameter.|
 
 ### Returns
 
@@ -573,11 +575,7 @@ GameCenter_Leaderboard_Submit(id, score, context)
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type `GameCenter_Leaderboard_Submit`
-
-|Key|Datatype|Description|
-|---|---|---|
-|success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Leaderboard_Submit`](Async_Events#gamecenter_leaderboard_submit)
 
 ### Example
 
@@ -614,12 +612,12 @@ GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart, rangeEnd
 |---|---|---|
 |leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The ID of the leaderboard to load.|
 |timeScope|[`GameCenter_Leaderboard_TimeScope`](Constants#gamecenter_leaderboard_timescope)|The time scope to load (today, week or all time).|
-|rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-|rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the range of ranks to use for getting the scores. The minimum rank is 1 and the maximum rank is 100.|
+|rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the range of ranks to use for getting the scores. The minimum rank is 1 and the maximum rank is 100.|
 
 ### Returns
 
-> Async Operation ID or [`GameCenter_Invalid`](Constants#gamecenter_invalid)
+> N/A
 
 ### Triggers
 
@@ -653,12 +651,12 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, ran
 |---|---|---|
 |leaderboardID|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The ID of the leaderboard to load.|
 |timeScope|[`GameCenter_Leaderboard_TimeScope`](Constants#gamecenter_leaderboard_timescope)|The time scope to load (today, week or all time).tion|
-|rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
-|rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Description|
+|rangeStart|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the range of ranks to use for getting the scores. The minimum rank is 1 and the maximum rank is 100.|
+|rangeEnd|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the range of ranks to use for getting the scores. The minimum rank is 1 and the maximum rank is 100.|
 
 ### Returns
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) Description
+> N/A
 
 ### Triggers
 
@@ -703,7 +701,7 @@ GameCenter_Achievement_Report(identifier, percent, showcompletionbanner)
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievements_Report`](Async_Events#gamecenter_achievements_report)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievement_Report`](Async_Events#gamecenter_achievement_report)
 
 ### Example
 
@@ -741,7 +739,7 @@ GameCenter_Achievement_ResetAll()
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievements_ResetAll`](Async_Events#gamecenter_achievements_resetall)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievement_ResetAll`](Async_Events#gamecenter_achievement_resetall)
 
 ### Example
 
@@ -779,7 +777,7 @@ GameCenter_Achievement_Load()
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievements_Load`](Async_Events#gamecenter_achievements_load)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievement_Load`](Async_Events#gamecenter_achievement_load)
 
 ### Example
 
@@ -793,41 +791,6 @@ GameCenter_Achievement_Load();
 ---
 # MacOS Functions
 
-<a id="top"></a>
-<!-- Page HTML do not touch -->
-<a /><p align="right">[Back To Top](#top)</p>
-
-## GameCenter_MacOS_RegisterCallbacks
-
-
-
-### Syntax
-
-```gml
-GameCenter_MacOS_RegisterCallbacks(please, do, NOT, call)
-```
-
-|Argument|Type|Description|
-|---|---|---|
-|please|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|do|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|NOT|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-|call|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Description|
-
-### Returns
-
-> N/A
-
-### Example
-
-```gml
-GameCenter_MacOS_RegisterCallbacks(please, do, NOT, call);
-```
-
-<br />
-<br />
-
----
 <a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
