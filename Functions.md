@@ -20,7 +20,7 @@ GameCenter_PresentView_Default()
 
 ### Triggers:
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Events#gamecenter_presentview_didfinish)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Event_Types#gamecenter_presentview_didfinish)
 
 ### Example
 
@@ -52,7 +52,7 @@ GameCenter_PresentView_Achievements();
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Events#gamecenter_presentview_didfinish)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Event_Types#gamecenter_presentview_didfinish)
 
 ### Example
 
@@ -94,7 +94,7 @@ GameCenter_PresentView_Achievement(achievement_id)
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Events#gamecenter_presentview_didfinish)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Event_Types#gamecenter_presentview_didfinish)
 
 ### Example
 
@@ -126,7 +126,7 @@ GameCenter_PresentView_Leaderboards()
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Events#gamecenter_presentview_didfinish)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_PresentView_DidFinish`](Async_Event_Types#gamecenter_presentview_didfinish)
 
 ### Example
 
@@ -161,8 +161,8 @@ GameCenter_PresentView_Leaderboard(id, timescope, playerscope)
 |Argument|Type|Description|
 |---|---|---|
 |id|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique leaderboard identification string.|
-|timescope|[GameCenter_Leaderboard_TimeScope](Constants.md#gamecenter_leaderboard_timescope)|The time scope to be displayed.|
-|playerscope|[GameCenter_Leaderboard_PlayerScope](Constants.md#gamecenter_leaderboard_playerscope)|The player scope to be displayed.|
+|timescope|[GameCenter_Leaderboard_TimeScope](Constants#gamecenter_leaderboard_timescope)|The time scope to be displayed.|
+|playerscope|[GameCenter_Leaderboard_PlayerScope](Constants#gamecenter_leaderboard_playerscope)|The player scope to be displayed.|
 
 ### Returns
 
@@ -200,7 +200,7 @@ GameCenter_LocalPlayer_Authenticate()
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Authenticate`](Async_Events#gamecenter_authenticate)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Authenticate`](Async_Event_Types#gamecenter_authenticate)
 
 ### Example
 
@@ -389,7 +389,7 @@ GameCenter_SavedGames_Fetch();
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_Fetch`](Async_Events#gamecenter_savedgames_fetch)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_Fetch`](Async_Event_Types#gamecenter_savedgames_fetch)
 
 ### Example
 
@@ -426,7 +426,7 @@ GameCenter_SavedGames_Save(name, data)
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_Save`](Async_Events.#GameCenter_SavedGames_Save)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_Save`](Async_Event_Types#GameCenter_SavedGames_Save)
 
 ### Example
 
@@ -462,7 +462,7 @@ GameCenter_SavedGames_Delete(name)
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_Delete`](Async_Events#gamecenter_savedgames_delete)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_Delete`](Async_Event_Types#gamecenter_savedgames_delete)
 
 ### Example
 
@@ -498,7 +498,7 @@ GameCenter_SavedGames_GetData(name)
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_GetData`](Async_Events#gamecenter_savedgames_getdata)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_GetData`](Async_Event_Types#gamecenter_savedgames_getdata)
 
 ### Example
 
@@ -535,7 +535,7 @@ GameCenter_SavedGames_ResolveConflict(conflict_id, data)
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_ResolveConflict`](Async_Events#gamecenter_savedgames_resolveconflict)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_SavedGames_ResolveConflict`](Async_Event_Types#gamecenter_savedgames_resolveconflict)
 
 ### Example
 
@@ -575,7 +575,7 @@ GameCenter_Leaderboard_Submit(id, score, context)
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Leaderboard_Submit`](Async_Events#gamecenter_leaderboard_submit)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Leaderboard_Submit`](Async_Event_Types#gamecenter_leaderboard_submit)
 
 ### Example
 
@@ -621,7 +621,7 @@ GameCenter_Leaderboard_LoadGlobal(leaderboardID, timeScope, rangeStart, rangeEnd
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Leaderboard_Load`](Async_Events#gamecenter_leaderboard_load)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Leaderboard_Load`](Async_Event_Types#gamecenter_leaderboard_load)
 
 ### Example
 
@@ -660,7 +660,7 @@ GameCenter_Leaderboard_LoadFriendsOnly(leaderboardID, timeScope, rangeStart, ran
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Leaderboard_Load`](Async_Events#gamecenter_leaderboard_load)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Leaderboard_Load`](Async_Event_Types#gamecenter_leaderboard_load)
 
 ### Example
 
@@ -701,7 +701,7 @@ GameCenter_Achievement_Report(identifier, percent, showcompletionbanner)
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievement_Report`](Async_Events#gamecenter_achievement_report)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievement_Report`](Async_Event_Types#gamecenter_achievement_report)
 
 ### Example
 
@@ -739,7 +739,7 @@ GameCenter_Achievement_ResetAll()
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievement_ResetAll`](Async_Events#gamecenter_achievement_resetall)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievement_ResetAll`](Async_Event_Types#gamecenter_achievement_resetall)
 
 ### Example
 
@@ -777,7 +777,7 @@ GameCenter_Achievement_Load()
 
 ### Triggers
 
-> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievement_Load`](Async_Events#gamecenter_achievement_load)
+> [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) of type [`GameCenter_Achievement_Load`](Async_Event_Types#gamecenter_achievement_load)
 
 ### Example
 
