@@ -1,3 +1,22 @@
+# Functions
+
+This page lists all the functions in the GameCenter extension.
+
+The functions are grouped under the following *modules*: 
+
+* ### [PresentView](#presentview-functions)
+* ### [LocalPlayer](#localplayer-functions)
+* ### [SavedGames](#savedgames-functions)
+* ### [Leaderboard](#leaderboard-functions)
+* ### [Achievement](#achievement-functions)
+* ### [MacOS](#macos-functions)
+* ### [AccessPoint](#accesspoint-functions)
+
+<br />
+<br />
+
+---
+
 # PresentView Functions
 
 <a id="top"></a>

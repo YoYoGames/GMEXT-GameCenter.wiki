@@ -25,7 +25,7 @@ if (!achievement_login_status()) {
 }
 ```
 
-This function would then trigger a callback [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm), where the [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) map would contain an "id" key of **achievement_our_info** and also some account information under "name" and "playerId".
+This function would then trigger a callback [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm), where the [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) map would contain an "id" key of `achievement_our_info` and also some account information under "name" and "playerId".
 
 ### New Version
 
@@ -37,7 +37,7 @@ if (!GameCenter_LocalPlayer_IsAuthenticated()) {
 }
 ```
 
-This function will then trigger a callback [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm), where the [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) map would contain a "type" key with the value "GameCenter_Authenticate" and a "success" key that can have a value of `true` or `false` (depending on whether or not the function was successful).
+This function will then trigger a callback [Async Social Event](https://manual.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm), where the [`async_load`](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) map would contain a "type" key with the value `GameCenter_Authenticate` and a "success" key that can have a value of `true` or `false` (depending on whether or not the function was successful).
 
 ```gml
 // After signing in if you need to query player information, you can do so
