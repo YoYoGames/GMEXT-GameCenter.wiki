@@ -20,6 +20,3 @@ This also needs to be set up inside the project itself, following these steps:
   ![Asset Browser Extension](assets/images/GameCenter_Code_Injection.png)
   
   In this panel you need to add/replace **(1)** which will configure the XCode project to use the name of the iCloud container you previously created and **(2)** this will make sure the iCloud Drive services permissions are automatically added.
-
-
-
