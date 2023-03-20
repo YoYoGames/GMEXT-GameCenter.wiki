@@ -8,7 +8,8 @@ The Apple GameCenter extension is to be used alongside your Apple Developer acco
 This also needs to be set up inside the project itself, following these steps:
 
   - Double click the **GameCenter** extension icon on your project: 
-![Asset Browser Extension](assets/images/GameCenter_AssetBrowser_extension.png)
+
+  ![Asset Browser Extension](assets/images/GameCenter_AssetBrowser_extension.png)
 
   - Click **iOS** line under **Extra Platforms**:
 
