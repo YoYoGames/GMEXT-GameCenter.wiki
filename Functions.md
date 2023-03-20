@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 # Functions
 
 This page lists all the functions in the GameCenter extension.
@@ -19,7 +21,6 @@ The functions are grouped under the following *modules*:
 
 # PresentView Functions
 
-<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -51,7 +52,7 @@ GameCenter_PresentView_Default();
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -89,7 +90,7 @@ achievement_show_achievements()
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -125,7 +126,7 @@ GameCenter_PresentView_Achievement(achievement_id);
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -163,7 +164,7 @@ achievement_show_leaderboards()
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -199,7 +200,7 @@ GameCenter_PresentView_Leaderboard("YYLeaderboard1", GameCenter_Leaderboard_Time
 ---
 # LocalPlayer Functions
 
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -237,7 +238,7 @@ achievement_login()
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -271,7 +272,7 @@ achievement_login_status()
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -299,7 +300,7 @@ var _underage = GameCenter_LocalPlayer_IsUnderage();
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -328,7 +329,7 @@ var _player_info = json_parse(_json);
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -356,7 +357,7 @@ var _multiplayer_restricted = GameCenter_LocalPlayer_IsMultiplayerGamingRestrict
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -388,7 +389,7 @@ GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted();
 ---
 # SavedGames Functions
 
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -420,7 +421,7 @@ GameCenter_SavedGames_Fetch();
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -457,7 +458,7 @@ GameCenter_SavedGames_Save(name, data);
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -493,7 +494,7 @@ GameCenter_SavedGames_Delete(name);
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -529,7 +530,7 @@ GameCenter_SavedGames_GetData(name);
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -568,7 +569,7 @@ GameCenter_SavedGames_ResolveConflict(conflict_id, data);
 ---
 # Leaderboard Functions
 
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -613,7 +614,7 @@ achievement_post_score()
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -652,7 +653,7 @@ GameCenter_Leaderboard_LoadGlobal("YYLeaderboard2", GameCenter_Leaderboard_TimeS
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -693,7 +694,7 @@ GameCenter_Leaderboard_LoadFriendsOnly("YYLeaderboard1", GameCenter_Leaderboard_
 ---
 # Achievement Functions
 
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -738,7 +739,7 @@ achievement_post()
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -776,7 +777,7 @@ achievement_reset()
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -810,7 +811,7 @@ GameCenter_Achievement_Load();
 ---
 # MacOS Functions
 
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -847,7 +848,7 @@ GameCenter_MacOS_SetWindowHandle(_handle);
 ---
 # AccessPoint Functions
 
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -879,7 +880,7 @@ GameCenter_AccessPoint_SetActive(true);
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -907,7 +908,7 @@ var _active = GameCenter_AccessPoint_GetActive();
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -939,7 +940,7 @@ GameCenter_AccessPoint_SetLocation(GameCenter_AccessPoint_Location_BottomLeading
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -977,7 +978,7 @@ switch(_location) {
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -1005,7 +1006,7 @@ var _presenting = GameCenter_AccessPoint_IsPresentingGameCenter();
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -1033,7 +1034,7 @@ var _visible = GameCenter_AccessPoint_IsVisible();
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -1065,7 +1066,7 @@ GameCenter_AccessPoint_SetShowHighlights(true);
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -1093,7 +1094,7 @@ var _highlights = GameCenter_AccessPoint_GetShowHighlights();
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -1128,7 +1129,7 @@ var _origin = [
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -1160,7 +1161,7 @@ GameCenter_AccessPoint_PresentWithState(GameCenter_AccessPoint_State_Achievement
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 

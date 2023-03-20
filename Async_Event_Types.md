@@ -1,6 +1,7 @@
+<a id="top"></a>
+
 # Async Event Types
 
-<a id="top"></a>
 <!-- Page HTML do not touch -->
 <a /><p align="right">[](#top)</p>
 
@@ -16,7 +17,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 <br />
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -28,7 +29,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -40,7 +41,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -80,7 +81,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |entry_info_X|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The info for the X'th entry.|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -92,7 +93,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -105,7 +106,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |achievement_id|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique name of the achievement.|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -117,7 +118,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -130,7 +131,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A **JSON formatted string** containing an array of [AchievementJSON](JSON_Structs#achievementjson) information (can be parsed into a struct using [json_parse](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm))|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -143,7 +144,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |slots|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A **JSON formatted string** with an **array** of [SlotJSON](JSON_Structs#slotjson) (can be parsed into a struct using [json_parse](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm))|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -157,7 +158,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |slot|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A **JSON formatted string** following the [SlotJSON](JSON_Structs#slotjson) structure. (can be parsed into a struct using [json_parse](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm))|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -169,7 +170,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -182,7 +183,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The data stored inside the save slot.|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -195,7 +196,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |conflictIndex|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The unique identification index of the conflict.|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
@@ -208,7 +209,7 @@ In case **success** is `false`, [`async_load`](https://manual.yoyogames.com/Game
 |slot|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A **JSON formatted string** following the [SlotJSON](JSON_Structs#slotjson) structure. (can be parsed into a struct using [json_parse](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm))|
 
 ---
-<a id="top"></a>
+
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
 
