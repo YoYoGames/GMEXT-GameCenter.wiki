@@ -6,7 +6,7 @@ This page lists all the functions in the GameCenter extension.
 
 The functions are grouped under the following *modules*: 
 
-* [PresentView](#presentview-functions)
+* [PresentView](#presentview)
 * [LocalPlayer](#localplayer-functions)
 * [SavedGames](#savedgames-functions)
 * [Leaderboard](#leaderboard-functions)
@@ -19,7 +19,7 @@ The functions are grouped under the following *modules*:
 
 ---
 
-# PresentView Functions
+# PresentView
 
 <!-- Page HTML do not touch -->
 <a /><p align="right">[Back To Top](#top)</p>
