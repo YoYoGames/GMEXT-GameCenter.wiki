@@ -6,13 +6,46 @@ This page lists all the functions in the GameCenter extension.
 
 The functions are grouped under the following *modules*: 
 
-* [PresentView](#presentview)
+* [PresentView](#presentview-functions)
+  * [`GameCenter_PresentView_Default`](#gamecenter_presentview_default)
+  * [`GameCenter_PresentView_Achievements`](#gamecenter_presentview_achievements)
+  * [`GameCenter_PresentView_Achievement`](#gamecenter_presentview_achievement)
+  * [`GameCenter_PresentView_Leaderboards`](#gamecenter_presentview_leaderboards)
+  * [`GameCenter_PresentView_Leaderboard`](#gamecenter_presentview_leaderboard)
 * [LocalPlayer](#localplayer-functions)
+  * [`GameCenter_LocalPlayer_Authenticate`](#gamecenter_localplayer_authenticate)
+  * [`GameCenter_LocalPlayer_IsAuthenticated`](#gamecenter_localplayer_isauthenticated)
+  * [`GameCenter_LocalPlayer_IsUnderage`](#gamecenter_localplayer_isunderage)
+  * [`GameCenter_LocalPlayer_GetInfo`](#gamecenter_localplayer_getinfo)
+  * [`GameCenter_LocalPlayer_IsMultiplayerGamingRestricted`](#gamecenter_localplayer_ismultiplayergamingrestricted)
+  * [`GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted`](#gamecenter_localplayer_ispersonalizedcommunicationrestricted)
 * [SavedGames](#savedgames-functions)
+  * [`GameCenter_SavedGames_Fetch`](#gamecenter_savedgames_fetch)
+  * [`GameCenter_SavedGames_Save`](#gamecenter_savedgames_save)
+  * [`GameCenter_SavedGames_Delete`](#gamecenter_savedgames_delete)
+  * [`GameCenter_SavedGames_GetData`](#gamecenter_savedgames_getdata)
+  * [`GameCenter_SavedGames_ResolveConflict`](#gamecenter_savedgames_resolveconflict)
 * [Leaderboard](#leaderboard-functions)
+  * [`GameCenter_Leaderboard_Submit`](#gamecenter_leaderboard_submit)
+  * [`GameCenter_Leaderboard_LoadGlobal`](#gamecenter_leaderboard_loadglobal)
+  * [`GameCenter_Leaderboard_LoadFriendsOnly`](#gamecenter_leaderboard_loadfriendsonly)
 * [Achievement](#achievement-functions)
+  * [`GameCenter_Achievement_Report`](#gamecenter_achievement_report)
+  * [`GameCenter_Achievement_ResetAll`](#gamecenter_achievement_resetall)
+  * [`GameCenter_Achievement_Load`](#gamecenter_achievement_load)
 * [MacOS](#macos-functions)
+  * [`GameCenter_MacOS_SetWindowHandle`](#gamecenter_macos_setwindowhandle)
 * [AccessPoint](#accesspoint-functions)
+  * [GameCenter_AccessPoint_GetActive](#gamecenter_accesspoint_getactive)
+  * [GameCenter_AccessPoint_SetLocation](#gamecenter_accesspoint_setlocation)
+  * [GameCenter_AccessPoint_GetLocation](#gamecenter_accesspoint_getlocation)
+  * [GameCenter_AccessPoint_IsPresentingGameCenter](#gamecenter_accesspoint_ispresentinggamecenter)
+  * [GameCenter_AccessPoint_IsVisible](#gamecenter_accesspoint_isvisible)
+  * [GameCenter_AccessPoint_SetShowHighlights](#gamecenter_accesspoint_setshowhighlights)
+  * [GameCenter_AccessPoint_GetShowHighlights](#gamecenter_accesspoint_getshowhighlights)
+  * [GameCenter_AccessPoint_GetCoordinate](#gamecenter_accesspoint_getcoordinate)
+  * [GameCenter_AccessPoint_PresentWithState](#gamecenter_accesspoint_presentwithstate)
+  * [GameCenter_AccessPoint_Present](#gamecenter_accesspoint_present)
 
 <br />
 <br />
@@ -198,7 +231,7 @@ GameCenter_PresentView_Leaderboard("YYLeaderboard1", GameCenter_Leaderboard_Time
 <br />
 
 ---
-# LocalPlayer Functions
+# LocalPlayer
 
 
 <!-- Page HTML do not touch -->
@@ -387,7 +420,7 @@ GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted();
 <br />
 
 ---
-# SavedGames Functions
+# SavedGames
 
 
 <!-- Page HTML do not touch -->
@@ -567,7 +600,7 @@ GameCenter_SavedGames_ResolveConflict(conflict_id, data);
 <br />
 
 ---
-# Leaderboard Functions
+# Leaderboard
 
 
 <!-- Page HTML do not touch -->
@@ -692,7 +725,7 @@ GameCenter_Leaderboard_LoadFriendsOnly("YYLeaderboard1", GameCenter_Leaderboard_
 <br />
 
 ---
-# Achievement Functions
+# Achievement
 
 
 <!-- Page HTML do not touch -->
@@ -809,7 +842,7 @@ GameCenter_Achievement_Load();
 <br />
 
 ---
-# MacOS Functions
+# MacOS
 
 
 <!-- Page HTML do not touch -->
@@ -846,7 +879,7 @@ GameCenter_MacOS_SetWindowHandle(_handle);
 <br />
 
 ---
-# AccessPoint Functions
+# AccessPoint
 
 
 <!-- Page HTML do not touch -->
