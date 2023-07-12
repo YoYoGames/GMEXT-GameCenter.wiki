@@ -22,7 +22,7 @@ Achievements are special milestones that indicate when a player has successfully
 
 ## Guides
 
-Guides for the mod.io extension.
+Guides for the GameCenter extension.
 
 * [None](Setup)
 * [Quick Start Guide](Quick_Start_Guide)
