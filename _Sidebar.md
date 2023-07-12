@@ -4,7 +4,7 @@
   * ### [Leaderboards](Quick_Start_Guide#leaderboards)
   * ### [Achievements](Quick_Start_Guide#achievements)
   * ### [Save Games \[NEW\]](Quick_Start_Guide#save-games-new)
-* ### [Functions](Functions)
+* ### Functions
   * ### [PresentView](Functions#presentview)
   * ### [LocalPlayer](Functions#localplayer)
   * ### [SavedGames](Functions#savedgames)
@@ -12,5 +12,3 @@
   * ### [Achievement](Functions#achievement)
   * ### [MacOS](Functions#macos)
   * ### [AccessPoint](Functions#accesspoint)
-* ### [Async Event Types](Async_Event_Types)
-* ### [Constants](Constants)
