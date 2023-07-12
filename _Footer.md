@@ -1,1 +1,1 @@
-YoYoGames 2023 | [GameMaker](https://gamemaker.io) | [Manual](https://manual.yoyogames.com) | [Help Centre](https://help.yoyogames.com/)
+<p align="center">GameMaker 2023</p>
