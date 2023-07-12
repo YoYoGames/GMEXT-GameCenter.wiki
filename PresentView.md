@@ -242,6 +242,11 @@ This function operates asynchronously, which means that it does not immediately 
 
 > [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
+|Key|Type|Description|
+|----|----|----|
+|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|"GameCenter_PresentView_DidFinish"|
+|success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
+
 <br>
 
 **Example:**
