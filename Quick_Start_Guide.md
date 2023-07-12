@@ -12,7 +12,6 @@ Even though not all old functions map perfectly into the new API, the following 
 
 * [GameCenter_LocalPlayer_IsAuthenticated](LocalPlayer#gamecenter_localplayer_isauthenticated) ⇔ achievement_login_status()
 * [GameCenter_LocalPlayer_Authenticate](LocalPlayer#gamecenter_localplayer_authenticate) ⇔ achievement_login()
-  * triggers the event of type [`GameCenter_Authenticate`](Async_Event_Types#gamecenter_authenticate)
 * [GameCenter_LocalPlayer_GetInfo](LocalPlayer#gamecenter_localplayer_getinfo) gets information on the local player.
 
 ### Old Version
