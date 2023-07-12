@@ -24,7 +24,7 @@ Achievements are special milestones that indicate when a player has successfully
 
 Guides for the GameCenter extension.
 
-* [None](Setup)
+* [Setup](setup)
 * [Quick Start Guide](Quick_Start_Guide)
 
 ## Modules

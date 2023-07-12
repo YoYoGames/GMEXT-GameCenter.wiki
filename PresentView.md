@@ -20,7 +20,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # GameCenter_PresentView_Default
 
-This function displays the general Apple GameCenter overlay screen with information on achievements and leaderboards. This overlay will trigger an [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
+This function displays the general Apple GameCenter overlay screen with information on achievements and leaderboards. This overlay will trigger a [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -67,7 +67,7 @@ GameCenter_PresentView_Default();
 
 # GameCenter_PresentView_Achievements
 
-This function displays the Apple GameCenter achievement overlay screen with all your achievement information. This overlay will trigger an [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
+This function displays the Apple GameCenter achievement overlay screen with all your achievement information. This overlay will trigger a [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -114,7 +114,7 @@ GameCenter_PresentView_Achievements();
 
 # GameCenter_PresentView_Achievement
 
-This function displays the Apple GameCenter achievement overlay screen with the information of the specified achievement. This overlay will trigger an [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
+This function displays the Apple GameCenter achievement overlay screen with the information of the specified achievement. This overlay will trigger a [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -165,7 +165,7 @@ GameCenter_PresentView_Achievement(achievement_id);
 
 # GameCenter_PresentView_Leaderboards
 
-This function displays the Apple GameCenter achievement overlay screen with all your leaderboards information. This overlay will trigger an [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
+This function displays the Apple GameCenter achievement overlay screen with all your leaderboards information. This overlay will trigger a [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -212,7 +212,7 @@ GameCenter_PresentView_Leaderboards();
 
 # GameCenter_PresentView_Leaderboard
 
-This function displays the Apple GameCenter leaderboard overlay screen with the information of a specific leaderboard. This overlay will trigger an [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
+This function displays the Apple GameCenter leaderboard overlay screen with the information of a specific leaderboard. This overlay will trigger a [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) when closed.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
