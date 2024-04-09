@@ -6,12 +6,12 @@
 
 This module offers a collection of functions designed to address specific tasks and provide utilities for various purposes. Explore the available functions to make the most of the functionalities provided by this module.
 
-* [GameCenter_LocalPlayer_Authenticate](LocalPlayer#gamecenter_localplayer_authenticate)
-* [GameCenter_LocalPlayer_IsAuthenticated](LocalPlayer#gamecenter_localplayer_isauthenticated)
-* [GameCenter_LocalPlayer_IsUnderage](LocalPlayer#gamecenter_localplayer_isunderage)
-* [GameCenter_LocalPlayer_GetInfo](LocalPlayer#gamecenter_localplayer_getinfo)
-* [GameCenter_LocalPlayer_IsMultiplayerGamingRestricted](LocalPlayer#gamecenter_localplayer_ismultiplayergamingrestricted)
-* [GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted](LocalPlayer#gamecenter_localplayer_ispersonalizedcommunicationrestricted)
+* [GameCenter_LocalPlayer_Authenticate](localplayer#gamecenter_localplayer_authenticate)
+* [GameCenter_LocalPlayer_IsAuthenticated](localplayer#gamecenter_localplayer_isauthenticated)
+* [GameCenter_LocalPlayer_IsUnderage](localplayer#gamecenter_localplayer_isunderage)
+* [GameCenter_LocalPlayer_GetInfo](localplayer#gamecenter_localplayer_getinfo)
+* [GameCenter_LocalPlayer_IsMultiplayerGamingRestricted](localplayer#gamecenter_localplayer_ismultiplayergamingrestricted)
+* [GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted](localplayer#gamecenter_localplayer_ispersonalizedcommunicationrestricted)
 
 <br>
 
@@ -21,9 +21,9 @@ This module offers a collection of functions designed to address specific tasks 
 
 # GameCenter_LocalPlayer_Authenticate
 
-This function requests the API for user authentication with GameCenter credentials. When using the Apple GameCenter extension you need to call this function before using any other functions. The function will not return any value but it will create a request that will trigger a [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback upon completion.
+This function requests the API for user authentication with GameCenter credentials. When using the Apple GameCenter extension you need to call this function before using any other functions. The function will not return any value but it will create a request that will trigger a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback upon completion.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -43,12 +43,12 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|"GameCenter_Authenticate"|
-|success|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|"GameCenter_Authenticate"|
+|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
 
 <br>
 
@@ -82,7 +82,7 @@ This function checks if the currently logged in user is authenticated or not.
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -116,7 +116,7 @@ This function checks if the currently logged in user is underage or not.
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -136,7 +136,7 @@ var _underage = GameCenter_LocalPlayer_IsUnderage();
 
 # GameCenter_LocalPlayer_GetInfo
 
-This function queries the Apple GameCenter server for information on the current player. The function will return a JSON formatted string that can be parsed into a struct using [json_parse](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm).
+This function queries the Apple GameCenter server for information on the current player. The function will return a JSON formatted string that can be parsed into a struct using [json_parse](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm).
 
 <br>
 
@@ -150,7 +150,7 @@ This function queries the Apple GameCenter server for information on the current
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -185,7 +185,7 @@ This function returns whether multiplayer gaming is restricted or not.
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -221,7 +221,7 @@ See: [personalizedCommunicationRestricted](https://developer.apple.com/documenta
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

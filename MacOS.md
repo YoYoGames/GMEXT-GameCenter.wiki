@@ -6,7 +6,7 @@
 
 This module offers a collection of functions designed to address specific tasks and provide utilities for various purposes. Explore the available functions to make the most of the functionalities provided by this module.
 
-* [GameCenter_MacOS_SetWindowHandle](MacOS#gamecenter_macos_setwindowhandle)
+* [GameCenter_MacOS_SetWindowHandle](macos#gamecenter_macos_setwindowhandle)
 
 <br>
 
@@ -16,7 +16,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # GameCenter_MacOS_SetWindowHandle
 
-This function passes the GameMaker window handle, as returned by [window_handle](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Cameras_And_Display/The_Game_Window/window_handle.htm), to the extension.
+This function passes the GameMaker window handle, as returned by [window_handle](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Cameras_And_Display/The_Game_Window/window_handle.htm), to the extension.
 
 On MacOS we need to pass this to the extension before actually using any functionality, or else the extension won't show any GameCenter pop-ups.
 
@@ -30,13 +30,13 @@ On MacOS we need to pass this to the extension before actually using any functio
 
 |Argument|Type|Description|
 |----|----|----|
-|result_of_window_handle|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The result of a call to [window_handle](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Cameras_And_Display/The_Game_Window/window_handle.htm)|
+|result_of_window_handle|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The result of a call to [window_handle](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Cameras_And_Display/The_Game_Window/window_handle.htm)|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

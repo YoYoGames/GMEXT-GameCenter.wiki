@@ -6,25 +6,25 @@
 
 This module offers a collection of functions designed to address specific tasks and provide utilities for various purposes. Explore the available functions to make the most of the functionalities provided by this module.
 
-* [GameCenter_AccessPoint_SetActive](AccessPoint#gamecenter_accesspoint_setactive)
-* [GameCenter_AccessPoint_GetActive](AccessPoint#gamecenter_accesspoint_getactive)
-* [GameCenter_AccessPoint_SetLocation](AccessPoint#gamecenter_accesspoint_setlocation)
-* [GameCenter_AccessPoint_GetLocation](AccessPoint#gamecenter_accesspoint_getlocation)
-* [GameCenter_AccessPoint_IsPresentingGameCenter](AccessPoint#gamecenter_accesspoint_ispresentinggamecenter)
-* [GameCenter_AccessPoint_IsVisible](AccessPoint#gamecenter_accesspoint_isvisible)
-* [GameCenter_AccessPoint_SetShowHighlights](AccessPoint#gamecenter_accesspoint_setshowhighlights)
-* [GameCenter_AccessPoint_GetShowHighlights](AccessPoint#gamecenter_accesspoint_getshowhighlights)
-* [GameCenter_AccessPoint_GetCoordinate](AccessPoint#gamecenter_accesspoint_getcoordinate)
-* [GameCenter_AccessPoint_PresentWithState](AccessPoint#gamecenter_accesspoint_presentwithstate)
-* [GameCenter_AccessPoint_Present](AccessPoint#gamecenter_accesspoint_present)
+* [GameCenter_AccessPoint_SetActive](accesspoint#gamecenter_accesspoint_setactive)
+* [GameCenter_AccessPoint_GetActive](accesspoint#gamecenter_accesspoint_getactive)
+* [GameCenter_AccessPoint_SetLocation](accesspoint#gamecenter_accesspoint_setlocation)
+* [GameCenter_AccessPoint_GetLocation](accesspoint#gamecenter_accesspoint_getlocation)
+* [GameCenter_AccessPoint_IsPresentingGameCenter](accesspoint#gamecenter_accesspoint_ispresentinggamecenter)
+* [GameCenter_AccessPoint_IsVisible](accesspoint#gamecenter_accesspoint_isvisible)
+* [GameCenter_AccessPoint_SetShowHighlights](accesspoint#gamecenter_accesspoint_setshowhighlights)
+* [GameCenter_AccessPoint_GetShowHighlights](accesspoint#gamecenter_accesspoint_getshowhighlights)
+* [GameCenter_AccessPoint_GetCoordinate](accesspoint#gamecenter_accesspoint_getcoordinate)
+* [GameCenter_AccessPoint_PresentWithState](accesspoint#gamecenter_accesspoint_presentwithstate)
+* [GameCenter_AccessPoint_Present](accesspoint#gamecenter_accesspoint_present)
 
 ## Constants
 
 This module includes a set of predefined constants that can be utilized for various purposes. Browse through the available constants to find values relevant to your needs and enhance the efficiency of your code.
 
-* [GameCenter_AccessPoint_Location](AccessPoint#gamecenter_accesspoint_location)
-* [GameCenter_AccessPoint_Coordinate](AccessPoint#gamecenter_accesspoint_coordinate)
-* [GameCenter_AccessPoint_State](AccessPoint#gamecenter_accesspoint_state)
+* [GameCenter_AccessPoint_Location](accesspoint#gamecenter_accesspoint_location)
+* [GameCenter_AccessPoint_Coordinate](accesspoint#gamecenter_accesspoint_coordinate)
+* [GameCenter_AccessPoint_State](accesspoint#gamecenter_accesspoint_state)
 
 <br>
 
@@ -46,7 +46,7 @@ Set a boolean value that determines whether to display the access point.
 
 |Argument|Type|Description|
 |----|----|----|
-|isActive|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the access point should be active.|
+|isActive|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the access point should be active.|
 
 <br>
 
@@ -86,7 +86,7 @@ Get a boolean value that determines whether to display the access point.
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -118,7 +118,7 @@ Set the corner of the screen to display the access point.
 
 |Argument|Type|Description|
 |----|----|----|
-|pointlocation|[GameCenter_AccessPoint_Location](AccessPoint#gamecenter_accesspoint_location)|The corner of the screen to display the access point.|
+|pointlocation|[GameCenter_AccessPoint_Location](accesspoint#gamecenter_accesspoint_location)|The corner of the screen to display the access point.|
 
 <br>
 
@@ -158,7 +158,7 @@ Get the corner of the screen to display the access point.
 
 **Returns:**
 
-> [GameCenter_AccessPoint_Location](AccessPoint#gamecenter_accesspoint_location)
+> [GameCenter_AccessPoint_Location](accesspoint#gamecenter_accesspoint_location)
 
 <br>
 
@@ -202,7 +202,7 @@ A boolean value that indicates whether the game is presenting the Game Center da
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -236,7 +236,7 @@ A boolean value that indicates whether the access point is visible.
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -268,7 +268,7 @@ Set a boolean value that indicates whether to display highlights for achievement
 
 |Argument|Type|Description|
 |----|----|----|
-|show|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to display highlights for achievements and current ranks for leaderboards.|
+|show|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to display highlights for achievements and current ranks for leaderboards.|
 
 <br>
 
@@ -308,7 +308,7 @@ Get a boolean value that indicates whether to display highlights for achievement
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -340,13 +340,13 @@ Get information on the frame of the access point in screen coordinates.
 
 |Argument|Type|Description|
 |----|----|----|
-|coordinate|[GameCenter_AccessPoint_Coordinate](AccessPoint#gamecenter_accesspoint_coordinate)|The type of coordinate to get.|
+|coordinate|[GameCenter_AccessPoint_Coordinate](accesspoint#gamecenter_accesspoint_coordinate)|The type of coordinate to get.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -381,7 +381,7 @@ This function displays the Game Center dashboard in the specified state.
 
 |Argument|Type|Description|
 |----|----|----|
-|state|[GameCenter_AccessPoint_State](AccessPoint#gamecenter_accesspoint_state)|The state in which to display the dashboard.|
+|state|[GameCenter_AccessPoint_State](accesspoint#gamecenter_accesspoint_state)|The state in which to display the dashboard.|
 
 <br>
 
@@ -445,8 +445,8 @@ Location of the access point
 
 These constants are referenced by the following functions:
 
-* [GameCenter_AccessPoint_SetLocation](AccessPoint#gamecenter_accesspoint_setlocation)
-* [GameCenter_AccessPoint_GetLocation](AccessPoint#gamecenter_accesspoint_getlocation)
+* [GameCenter_AccessPoint_SetLocation](accesspoint#gamecenter_accesspoint_setlocation)
+* [GameCenter_AccessPoint_GetLocation](accesspoint#gamecenter_accesspoint_getlocation)
 
 <br>
 
@@ -469,7 +469,7 @@ Coordinate of the access point
 
 These constants are referenced by the following functions:
 
-* [GameCenter_AccessPoint_GetCoordinate](AccessPoint#gamecenter_accesspoint_getcoordinate)
+* [GameCenter_AccessPoint_GetCoordinate](accesspoint#gamecenter_accesspoint_getcoordinate)
 
 <br>
 
@@ -492,7 +492,7 @@ State of the access point
 
 These constants are referenced by the following functions:
 
-* [GameCenter_AccessPoint_PresentWithState](AccessPoint#gamecenter_accesspoint_presentwithstate)
+* [GameCenter_AccessPoint_PresentWithState](accesspoint#gamecenter_accesspoint_presentwithstate)
 
 <br>
 

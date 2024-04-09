@@ -25,19 +25,19 @@ Achievements are special milestones that indicate when a player has successfully
 Guides for the GameCenter extension.
 
 * [Setup](setup)
-* [Quick Start Guide](Quick_Start_Guide)
+* [Quick Start Guide](quick_start_guide)
 
 ## Modules
 
 The following are the available modules for the GameCenter extension:
 
-* [PresentView](PresentView)
-* [LocalPlayer](LocalPlayer)
-* [SavedGames](SavedGames)
-* [Leaderboard](Leaderboard)
-* [Achievement](Achievement)
-* [MacOS](MacOS)
-* [AccessPoint](AccessPoint)
+* [PresentView](presentview)
+* [LocalPlayer](localplayer)
+* [SavedGames](savedgames)
+* [Leaderboard](leaderboard)
+* [Achievement](achievement)
+* [MacOS](macos)
+* [AccessPoint](accesspoint)
 
 <br>
 
