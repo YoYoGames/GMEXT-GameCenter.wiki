@@ -12,5 +12,4 @@
   * [SavedGames](savedgames)
   * [Leaderboard](leaderboard)
   * [Achievement](achievement)
-  * [MacOS](macos)
   * [AccessPoint](accesspoint)

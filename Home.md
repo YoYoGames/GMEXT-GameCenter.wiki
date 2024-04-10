@@ -36,7 +36,6 @@ The following are the available modules for the GameCenter extension:
 * [SavedGames](savedgames)
 * [Leaderboard](leaderboard)
 * [Achievement](achievement)
-* [MacOS](macos)
 * [AccessPoint](accesspoint)
 
 <br>
