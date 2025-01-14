@@ -35,6 +35,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -80,6 +84,10 @@ This function checks if the currently logged in user is authenticated or not.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -114,6 +122,10 @@ This function checks if the currently logged in user is underage or not.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -145,6 +157,10 @@ This function queries the Apple GameCenter server for information on the current
 > ```gml
 > GameCenter_LocalPlayer_GetInfo()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -183,6 +199,10 @@ This function returns whether multiplayer gaming is restricted or not.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -216,6 +236,10 @@ See: [personalizedCommunicationRestricted](https://developer.apple.com/documenta
 > ```gml
 > GameCenter_LocalPlayer_IsPersonalizedCommunicationRestricted()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 

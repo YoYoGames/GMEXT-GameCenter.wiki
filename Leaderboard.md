@@ -35,14 +35,18 @@ This function operates asynchronously, which means that it does not immediately 
 **Syntax:**
 
 > ```gml
-> GameCenter_Leaderboard_Submit(id, score, context)
+> GameCenter_Leaderboard_Submit(id, score, context=undefined)
 > ```
 
 |Argument|Type|Description|
 |----|----|----|
 |id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique identifier of the leaderboard.|
 |score|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to be submitted to the leaderboard (remember that only the highest score value is displayed in the leaderboard).|
-|context|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|**OPTIONAL** This parameter corresponds to the [context](https://developer.apple.com/documentation/gamekit/gkscore/1399250-context?language=objc) parameter.|
+|context|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|This is an integer value that your game uses. It corresponds to the [context](https://developer.apple.com/documentation/gamekit/gkscore/1399250-context?language=objc) parameter.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -98,6 +102,10 @@ This function operates asynchronously, which means that it does not immediately 
 |timeScope|[GameCenter_Leaderboard_TimeScope](leaderboard#gamecenter_leaderboard_timescope)|The time scope to load (today, week or all time).|
 |rangeStart|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the range of ranks to use for getting the scores. The minimum rank is 1 and the maximum rank is 100.|
 |rangeEnd|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the range of ranks to use for getting the scores. The minimum rank is 1 and the maximum rank is 100.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -180,6 +188,10 @@ This function operates asynchronously, which means that it does not immediately 
 |timeScope|[GameCenter_Leaderboard_TimeScope](leaderboard#gamecenter_leaderboard_timescope)|The time scope to load (today, week or all time).|
 |rangeStart|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the range of ranks to use for getting the scores. The minimum rank is 1 and the maximum rank is 100.|
 |rangeEnd|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies the range of ranks to use for getting the scores. The minimum rank is 1 and the maximum rank is 100.|
+
+<br>
+
+ <br>
 
 <br>
 

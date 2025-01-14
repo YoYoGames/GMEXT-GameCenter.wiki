@@ -34,6 +34,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -78,6 +82,10 @@ This function operates asynchronously, which means that it does not immediately 
 > ```gml
 > GameCenter_PresentView_Achievements()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -132,6 +140,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -176,6 +188,10 @@ This function operates asynchronously, which means that it does not immediately 
 > ```gml
 > GameCenter_PresentView_Leaderboards()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -229,6 +245,10 @@ This function operates asynchronously, which means that it does not immediately 
 |id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique leaderboard identification string.|
 |timescope|[GameCenter_Leaderboard_TimeScope](leaderboard#gamecenter_leaderboard_timescope)|The time scope to be displayed.|
 |playerscope|[GameCenter_Leaderboard_PlayerScope](leaderboard#gamecenter_leaderboard_playerscope)|The player scope to be displayed.|
+
+<br>
+
+ <br>
 
 <br>
 

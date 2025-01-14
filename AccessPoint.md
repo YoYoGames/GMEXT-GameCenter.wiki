@@ -50,6 +50,10 @@ Set a boolean value that determines whether to display the access point.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -81,6 +85,10 @@ Get a boolean value that determines whether to display the access point.
 > ```gml
 > GameCenter_AccessPoint_GetActive()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -122,6 +130,10 @@ Set the corner of the screen to display the access point.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -153,6 +165,10 @@ Get the corner of the screen to display the access point.
 > ```gml
 > GameCenter_AccessPoint_GetLocation()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -200,6 +216,10 @@ A boolean value that indicates whether the game is presenting the Game Center da
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -231,6 +251,10 @@ A boolean value that indicates whether the access point is visible.
 > ```gml
 > GameCenter_AccessPoint_IsVisible()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -272,6 +296,10 @@ Set a boolean value that indicates whether to display highlights for achievement
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -303,6 +331,10 @@ Get a boolean value that indicates whether to display highlights for achievement
 > ```gml
 > GameCenter_AccessPoint_GetShowHighlights()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -341,6 +373,10 @@ Get information on the frame of the access point in screen coordinates.
 |Argument|Type|Description|
 |----|----|----|
 |coordinate|[GameCenter_AccessPoint_Coordinate](accesspoint#gamecenter_accesspoint_coordinate)|The type of coordinate to get.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -385,6 +421,10 @@ This function displays the Game Center dashboard in the specified state.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -416,6 +456,10 @@ This function displays the Game Center dashboard.
 > ```gml
 > GameCenter_AccessPoint_Present()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 

@@ -45,6 +45,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -93,6 +97,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -137,6 +145,10 @@ This function operates asynchronously, which means that it does not immediately 
 > ```gml
 > GameCenter_Achievement_Load()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 

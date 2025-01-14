@@ -40,6 +40,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -90,6 +94,10 @@ This function operates asynchronously, which means that it does not immediately 
 |----|----|----|
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique identifier of the save game slot.|
 |data|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The data string to be saved. Note that you can save complex data by using structs/arrays/maps/lists and converting them to strings.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -146,6 +154,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -194,6 +206,10 @@ This function operates asynchronously, which means that it does not immediately 
 |Argument|Type|Description|
 |----|----|----|
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique identifier of the save game slot.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -247,6 +263,10 @@ This function operates asynchronously, which means that it does not immediately 
 |----|----|----|
 |conflict_id|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The unique identifier of the conflict.|
 |data|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A string containing the data you want to save (note that you can use a JSON formatted string to store data)|
+
+<br>
+
+ <br>
 
 <br>
 
