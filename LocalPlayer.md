@@ -92,6 +92,8 @@ This function checks if the currently logged in user is authenticated or not.
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
+Whether or not authentication succeeded.
+
 <br>
 
 **Example:**
@@ -130,6 +132,8 @@ This function checks if the currently logged in user is underage or not.
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
+Whether or not the current player is underaged.
+
 <br>
 
 **Example:**
@@ -167,6 +171,8 @@ This function queries the Apple GameCenter server for information on the current
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+
+A **JSON formatted string** containing player information.
 
 <br>
 
@@ -207,6 +213,8 @@ This function returns whether multiplayer gaming is restricted or not.
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
+Whether multiplayer gaming is restricted or not.
+
 <br>
 
 **Example:**
@@ -246,6 +254,8 @@ See: [personalizedCommunicationRestricted](https://developer.apple.com/documenta
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+Whether personalized communication is restricted or not.
 
 <br>
 

@@ -96,6 +96,8 @@ Get a boolean value that determines whether to display the access point.
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
+Whether the access point is active.
+
 <br>
 
 **Example:**
@@ -383,6 +385,8 @@ Get information on the frame of the access point in screen coordinates.
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+The value of the requested coordinate.
 
 <br>
 
