@@ -1,30 +1,32 @@
 <a id="top"></a>
 
-# **AccessPoint**
+# **Access Point**
+
+
 
 ## Functions
 
-This module offers a collection of functions designed to address specific tasks and provide utilities for various purposes. Explore the available functions to make the most of the functionalities provided by this module.
+The following functions are provided to control the Game Center access point:
 
-* [GameCenter_AccessPoint_SetActive](accesspoint#gamecenter_accesspoint_setactive)
-* [GameCenter_AccessPoint_GetActive](accesspoint#gamecenter_accesspoint_getactive)
-* [GameCenter_AccessPoint_SetLocation](accesspoint#gamecenter_accesspoint_setlocation)
-* [GameCenter_AccessPoint_GetLocation](accesspoint#gamecenter_accesspoint_getlocation)
-* [GameCenter_AccessPoint_IsPresentingGameCenter](accesspoint#gamecenter_accesspoint_ispresentinggamecenter)
-* [GameCenter_AccessPoint_IsVisible](accesspoint#gamecenter_accesspoint_isvisible)
-* [GameCenter_AccessPoint_SetShowHighlights](accesspoint#gamecenter_accesspoint_setshowhighlights)
-* [GameCenter_AccessPoint_GetShowHighlights](accesspoint#gamecenter_accesspoint_getshowhighlights)
-* [GameCenter_AccessPoint_GetCoordinate](accesspoint#gamecenter_accesspoint_getcoordinate)
-* [GameCenter_AccessPoint_PresentWithState](accesspoint#gamecenter_accesspoint_presentwithstate)
-* [GameCenter_AccessPoint_Present](accesspoint#gamecenter_accesspoint_present)
+* [gamecenter_access_point_set_active](accesspoint#gamecenter_access_point_set_active)
+* [gamecenter_access_point_get_active](accesspoint#gamecenter_access_point_get_active)
+* [gamecenter_access_point_set_location](accesspoint#gamecenter_access_point_set_location)
+* [gamecenter_access_point_get_location](accesspoint#gamecenter_access_point_get_location)
+* [gamecenter_access_point_is_presenting_game_center](accesspoint#gamecenter_access_point_is_presenting_game_center)
+* [gamecenter_access_point_is_visible](accesspoint#gamecenter_access_point_is_visible)
+* [gamecenter_access_point_set_show_highlights](accesspoint#gamecenter_access_point_set_show_highlights)
+* [gamecenter_access_point_get_show_highlights](accesspoint#gamecenter_access_point_get_show_highlights)
+* [gamecenter_access_point_get_coordinate](accesspoint#gamecenter_access_point_get_coordinate)
+* [gamecenter_access_point_present_with_state](accesspoint#gamecenter_access_point_present_with_state)
+* [gamecenter_access_point_present](accesspoint#gamecenter_access_point_present)
 
 ## Constants
 
-This module includes a set of predefined constants that can be utilized for various purposes. Browse through the available constants to find values relevant to your needs and enhance the efficiency of your code.
+The following enumerations are provided to configure the Game Center access point:
 
-* [GameCenter_AccessPoint_Location](accesspoint#gamecenter_accesspoint_location)
-* [GameCenter_AccessPoint_Coordinate](accesspoint#gamecenter_accesspoint_coordinate)
-* [GameCenter_AccessPoint_State](accesspoint#gamecenter_accesspoint_state)
+* [GameCenterAccessPointLocation](accesspoint#gamecenteraccesspointlocation)
+* [GameCenterAccessPointCoordinate](accesspoint#gamecenteraccesspointcoordinate)
+* [GameCenterViewState](accesspoint#gamecenterviewstate)
 
 <br>
 
@@ -32,63 +34,25 @@ This module includes a set of predefined constants that can be utilized for vari
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_AccessPoint_SetActive
+# gamecenter_access_point_set_active
 
-Set a boolean value that determines whether to display the access point.
+This function shows or hides the Game Center access point, the floating Game Center badge (`GKAccessPoint`).
+
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On older OS versions this function returns `false` and does nothing.
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> GameCenter_AccessPoint_SetActive(isActive)
+> gamecenter_access_point_set_active(active)
 > ```
 
 |Argument|Type|Description|
 |----|----|----|
-|isActive|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the access point should be active.|
-
-<br>
-
- <br>
-
-<br>
-
-**Returns:**
-
-> N/A
-
-<br>
-
-**Example:**
-
-```gml
-GameCenter_AccessPoint_SetActive(true);
-```
-
-<br>
-
-<br>
-
----
-
-<p align="right"><a href="#top">Back To Top</a></p>
-
-# GameCenter_AccessPoint_GetActive
-
-Get a boolean value that determines whether to display the access point.
-
-<br>
-
-**Syntax:**
-
-> ```gml
-> GameCenter_AccessPoint_GetActive()
-> ```
-
-<br>
-
- <br>
+|active|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the access point should be active (shown) or not|
 
 <br>
 
@@ -96,129 +60,39 @@ Get a boolean value that determines whether to display the access point.
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
-Whether the access point is active.
+Whether the access point's active state was successfully set
 
 <br>
 
 **Example:**
 
 ```gml
-var _active = GameCenter_AccessPoint_GetActive();
+gamecenter_access_point_set_active(true);
 ```
+This code shows the Game Center access point.
 
 <br>
 
-<br>
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_AccessPoint_SetLocation
+# gamecenter_access_point_get_active
 
-Set the corner of the screen to display the access point.
+This function returns whether the Game Center access point is currently active.
+
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On older OS versions this function returns `false`.
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> GameCenter_AccessPoint_SetLocation(pointlocation)
+> gamecenter_access_point_get_active()
 > ```
-
-|Argument|Type|Description|
-|----|----|----|
-|pointlocation|[GameCenter_AccessPoint_Location](accesspoint#gamecenter_accesspoint_location)|The corner of the screen to display the access point.|
-
-<br>
-
- <br>
-
-<br>
-
-**Returns:**
-
-> N/A
-
-<br>
-
-**Example:**
-
-```gml
-GameCenter_AccessPoint_SetLocation(GameCenter_AccessPoint_Location_BottomLeading);
-```
-
-<br>
-
-<br>
-
----
-
-<p align="right"><a href="#top">Back To Top</a></p>
-
-# GameCenter_AccessPoint_GetLocation
-
-Get the corner of the screen to display the access point.
-
-<br>
-
-**Syntax:**
-
-> ```gml
-> GameCenter_AccessPoint_GetLocation()
-> ```
-
-<br>
-
- <br>
-
-<br>
-
-**Returns:**
-
-> [GameCenter_AccessPoint_Location](accesspoint#gamecenter_accesspoint_location)
-
-<br>
-
-**Example:**
-
-```gml
-var _location = GameCenter_AccessPoint_GetLocation();
-switch(_location) {
-    case GameCenter_AccessPoint_Location_TopLeading:
-        break;
-    case GameCenter_AccessPoint_Location_TopTrailing:
-        break;
-    case GameCenter_AccessPoint_Location_BottomLeading:
-        break;
-    case GameCenter_AccessPoint_Location_BottomTrailing:
-        break;
- }
-```
-
-<br>
-
-<br>
-
----
-
-<p align="right"><a href="#top">Back To Top</a></p>
-
-# GameCenter_AccessPoint_IsPresentingGameCenter
-
-A boolean value that indicates whether the game is presenting the Game Center dashboard.
-
-<br>
-
-**Syntax:**
-
-> ```gml
-> GameCenter_AccessPoint_IsPresentingGameCenter()
-> ```
-
-<br>
-
- <br>
 
 <br>
 
@@ -226,37 +100,44 @@ A boolean value that indicates whether the game is presenting the Game Center da
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
+Whether the access point is active
+
 <br>
 
 **Example:**
 
 ```gml
-var _presenting = GameCenter_AccessPoint_IsPresentingGameCenter();
+var _active = gamecenter_access_point_get_active();
+show_debug_message($"Access point active: {_active}");
 ```
+This code gets whether the access point is active and outputs it in a debug message.
 
 <br>
 
-<br>
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_AccessPoint_IsVisible
+# gamecenter_access_point_set_location
 
-A boolean value that indicates whether the access point is visible.
+This function sets the screen corner in which the Game Center access point is displayed, using a [GameCenterAccessPointLocation](accesspoint#gamecenteraccesspointlocation) value.
+
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On older OS versions this function returns `false` and does nothing.
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> GameCenter_AccessPoint_IsVisible()
+> gamecenter_access_point_set_location(location)
 > ```
 
-<br>
-
- <br>
+|Argument|Type|Description|
+|----|----|----|
+|location|[GameCenterAccessPointLocation](accesspoint#gamecenteraccesspointlocation)|The screen corner in which to display the access point|
 
 <br>
 
@@ -264,121 +145,39 @@ A boolean value that indicates whether the access point is visible.
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
-<br>
-
-**Example:**
-
-```gml
-var _visible = GameCenter_AccessPoint_IsVisible();
-```
-
-<br>
-
-<br>
-
----
-
-<p align="right"><a href="#top">Back To Top</a></p>
-
-# GameCenter_AccessPoint_SetShowHighlights
-
-Set a boolean value that indicates whether to display highlights for achievements and current ranks for leaderboards.
-
-<br>
-
-**Syntax:**
-
-> ```gml
-> GameCenter_AccessPoint_SetShowHighlights(show)
-> ```
-
-|Argument|Type|Description|
-|----|----|----|
-|show|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to display highlights for achievements and current ranks for leaderboards.|
-
-<br>
-
- <br>
-
-<br>
-
-**Returns:**
-
-> N/A
+Whether the location was successfully set
 
 <br>
 
 **Example:**
 
 ```gml
-GameCenter_AccessPoint_SetShowHighlights(true);
+gamecenter_access_point_set_location(GameCenterAccessPointLocation.TopTrailing);
 ```
+This code positions the access point in the top trailing corner of the screen.
 
 <br>
 
-<br>
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_AccessPoint_GetShowHighlights
+# gamecenter_access_point_get_location
 
-Get a boolean value that indicates whether to display highlights for achievements and current ranks for leaderboards.
+This function returns the screen corner in which the Game Center access point is displayed, as the [GameCenterAccessPointLocation](accesspoint#gamecenteraccesspointlocation) value cast to a {Real}.
+
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On older OS versions this function returns `-1`.
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> GameCenter_AccessPoint_GetShowHighlights()
+> gamecenter_access_point_get_location()
 > ```
-
-<br>
-
- <br>
-
-<br>
-
-**Returns:**
-
-> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
-
-<br>
-
-**Example:**
-
-```gml
-var _highlights = GameCenter_AccessPoint_GetShowHighlights();
-```
-
-<br>
-
-<br>
-
----
-
-<p align="right"><a href="#top">Back To Top</a></p>
-
-# GameCenter_AccessPoint_GetCoordinate
-
-Get information on the frame of the access point in screen coordinates.
-
-<br>
-
-**Syntax:**
-
-> ```gml
-> GameCenter_AccessPoint_GetCoordinate(coordinate)
-> ```
-
-|Argument|Type|Description|
-|----|----|----|
-|coordinate|[GameCenter_AccessPoint_Coordinate](accesspoint#gamecenter_accesspoint_coordinate)|The type of coordinate to get.|
-
-<br>
-
- <br>
 
 <br>
 
@@ -386,172 +185,428 @@ Get information on the frame of the access point in screen coordinates.
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
-The value of the requested coordinate.
+The location as the enum value, or `-1` if unavailable
 
 <br>
 
 **Example:**
 
 ```gml
-var _origin = [
-    GameCenter_AccessPoint_GetCoordinate(GameCenter_AccessPoint_Coordinate_OriginX),
-    GameCenter_AccessPoint_GetCoordinate(GameCenter_AccessPoint_Coordinate_OriginY)
-];
+var _location = gamecenter_access_point_get_location();
+if (_location == GameCenterAccessPointLocation.TopLeading)
+{
+    show_debug_message("Access point is in the top leading corner.");
+}
 ```
+This code gets the access point's location and checks whether it is in the top leading corner.
 
 <br>
 
-<br>
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_AccessPoint_PresentWithState
+# gamecenter_access_point_is_presenting_game_center
 
-This function displays the Game Center dashboard in the specified state.
+This function returns whether the access point is currently presenting the Game Center UI.
+
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On older OS versions this function returns `false`.
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> GameCenter_AccessPoint_PresentWithState(state)
+> gamecenter_access_point_is_presenting_game_center()
+> ```
+
+<br>
+
+**Returns:**
+
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+Whether the access point is currently showing the Game Center UI
+
+<br>
+
+**Example:**
+
+```gml
+if (gamecenter_access_point_is_presenting_game_center())
+{
+    show_debug_message("The Game Center UI is open.");
+}
+```
+This code checks whether the Game Center UI is currently being presented.
+
+<br>
+
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# gamecenter_access_point_is_visible
+
+This function returns whether the access point is currently visible on screen.
+
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On older OS versions this function returns `false`.
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> gamecenter_access_point_is_visible()
+> ```
+
+<br>
+
+**Returns:**
+
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+Whether the access point is currently on screen
+
+<br>
+
+**Example:**
+
+```gml
+var _visible = gamecenter_access_point_is_visible();
+```
+This code gets whether the access point is currently visible on screen.
+
+<br>
+
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# gamecenter_access_point_set_show_highlights
+
+This function sets whether the access point shows achievement and rank highlights.
+
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On older OS versions this function returns `false` and does nothing.
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> gamecenter_access_point_set_show_highlights(show)
 > ```
 
 |Argument|Type|Description|
 |----|----|----|
-|state|[GameCenter_AccessPoint_State](accesspoint#gamecenter_accesspoint_state)|The state in which to display the dashboard.|
-
-<br>
-
- <br>
+|show|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the access point should show highlights or not|
 
 <br>
 
 **Returns:**
 
-> N/A
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+Whether the setting was successfully applied
 
 <br>
 
 **Example:**
 
 ```gml
-GameCenter_AccessPoint_PresentWithState(GameCenter_AccessPoint_State_Achievements);
+gamecenter_access_point_set_show_highlights(true);
 ```
+This code enables achievement and rank highlights on the access point.
 
 <br>
 
-<br>
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_AccessPoint_Present
+# gamecenter_access_point_get_show_highlights
 
-This function displays the Game Center dashboard.
+This function returns whether the access point shows achievement and rank highlights.
+
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On older OS versions this function returns `false`.
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> GameCenter_AccessPoint_Present()
+> gamecenter_access_point_get_show_highlights()
 > ```
-
-<br>
-
- <br>
 
 <br>
 
 **Returns:**
 
-> N/A
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+Whether the access point shows highlights
 
 <br>
 
 **Example:**
 
 ```gml
-GameCenter_AccessPoint_Present();
+var _highlights = gamecenter_access_point_get_show_highlights();
 ```
+This code gets whether the access point shows highlights.
 
 <br>
 
-<br>
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_AccessPoint_Location
+# gamecenter_access_point_get_coordinate
 
-Location of the access point
+This function returns a single component (X, Y, Width or Height, per [GameCenterAccessPointCoordinate](accesspoint#gamecenteraccesspointcoordinate)) of the access point's on-screen frame, in screen coordinates.
 
-These constants are referenced by the following functions:
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On older OS versions this function returns `-1`.
 
-* [GameCenter_AccessPoint_SetLocation](accesspoint#gamecenter_accesspoint_setlocation)
-* [GameCenter_AccessPoint_GetLocation](accesspoint#gamecenter_accesspoint_getlocation)
+<br>
+
+**Syntax:**
+
+> ```gml
+> gamecenter_access_point_get_coordinate(coordinate)
+> ```
+
+|Argument|Type|Description|
+|----|----|----|
+|coordinate|[GameCenterAccessPointCoordinate](accesspoint#gamecenteraccesspointcoordinate)|The frame component to retrieve|
 
 <br>
 
-|Member|Description|
-|----|----|
-|`GameCenter_AccessPoint_Location_TopLeading`|The access point is in the upper-left corner of the screen.|
-|`GameCenter_AccessPoint_Location_TopTrailing`|The access point is in the upper-right corner of the screen.|
-|`GameCenter_AccessPoint_Location_BottomLeading`|The access point is in the lower-left corner of the screen.|
-|`GameCenter_AccessPoint_Location_BottomTrailing`|The access point is in the lower-right corner of the screen.|
+**Returns:**
+
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+The requested frame component in screen coordinates, or `-1` if unavailable
 
 <br>
+
+**Example:**
+
+```gml
+var _x = gamecenter_access_point_get_coordinate(GameCenterAccessPointCoordinate.X);
+var _y = gamecenter_access_point_get_coordinate(GameCenterAccessPointCoordinate.Y);
+show_debug_message($"Access point at: {_x}, {_y}");
+```
+This code gets the X and Y coordinates of the access point's on-screen frame.
+
+<br>
+
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_AccessPoint_Coordinate
+# gamecenter_access_point_present_with_state
 
-Coordinate of the access point
+This function triggers the access point to open a specific Game Center view, given by a [GameCenterViewState](accesspoint#gamecenterviewstate) value. The `callback` fires once the view is dismissed.
 
-These constants are referenced by the following functions:
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On an unsupported OS this function returns `false` and still invokes the callback once, so a caller awaiting it does not hang.
+> [!NOTE]
+>
+>  The [GameCenterViewState](accesspoint#gamecenterviewstate) values `Challenges` and `LocalPlayerFriendsList` require newer OS versions (iOS 17.2 / macOS 14.2); selecting them on an older OS may show an empty or unexpected screen.
 
-* [GameCenter_AccessPoint_GetCoordinate](accesspoint#gamecenter_accesspoint_getcoordinate)
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> gamecenter_access_point_present_with_state(state, callback)
+> ```
+
+|Argument|Type|Description|
+|----|----|----|
+|state|[GameCenterViewState](accesspoint#gamecenterviewstate)|The Game Center view to open|
+|callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function to call when the presented view is dismissed|
 
 <br>
 
-|Member|Description|
-|----|----|
-|`GameCenter_AccessPoint_Coordinate_OriginX`|The origin position x coordinate of the access point|
-|`GameCenter_AccessPoint_Coordinate_OriginY`|The origin position y coordinate of the access point|
-|`GameCenter_AccessPoint_Coordinate_SizeWidth`|The width of the access point|
-|`GameCenter_AccessPoint_Coordinate_SizeHeight`|The height of the access point|
+**Returns:**
+
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+Whether the view was successfully triggered
 
 <br>
+
+**Triggers:**
+
+> [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm)
+
+This callback is triggered when the presented Game Center view is dismissed. It carries no data, so it is called with no arguments.
+
+<br>
+
+**Example:**
+
+```gml
+gamecenter_access_point_present_with_state(GameCenterViewState.Leaderboards, function()
+{
+    show_debug_message("Game Center view dismissed.");
+});
+```
+This code opens the Game Center leaderboards view from the access point and outputs a debug message when it is dismissed.
+
+<br>
+
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_AccessPoint_State
+# gamecenter_access_point_present
 
-State of the access point
+This function triggers the access point to open the default Game Center dashboard. The `callback` fires once the dashboard is dismissed.
+
+> [!NOTE]
+>
+>  The access point requires iOS 14 / macOS 11. On an unsupported OS this function returns `false` and still invokes the callback once, so a caller awaiting it does not hang.
+
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> gamecenter_access_point_present(callback)
+> ```
+
+|Argument|Type|Description|
+|----|----|----|
+|callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function to call when the presented view is dismissed|
+
+<br>
+
+**Returns:**
+
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+Whether the dashboard was successfully triggered
+
+<br>
+
+**Triggers:**
+
+> [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm)
+
+This callback is triggered when the presented Game Center dashboard is dismissed. It carries no data, so it is called with no arguments.
+
+<br>
+
+**Example:**
+
+```gml
+gamecenter_access_point_present(function()
+{
+    show_debug_message("Game Center dashboard dismissed.");
+});
+```
+This code opens the default Game Center dashboard from the access point and outputs a debug message when it is dismissed.
+
+<br>
+
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# GameCenterAccessPointLocation
+
+This enumeration contains the screen corners in which the Game Center access point can be displayed.
 
 These constants are referenced by the following functions:
 
-* [GameCenter_AccessPoint_PresentWithState](accesspoint#gamecenter_accesspoint_presentwithstate)
+* [gamecenter_access_point_set_location](accesspoint#gamecenter_access_point_set_location)
 
 <br>
 
 |Member|Description|
 |----|----|
-|`GameCenter_AccessPoint_State_Default`|The access point presents the default screen.|
-|`GameCenter_AccessPoint_State_Leaderboards`|The access point presents leaderboard sets or leaderboards if there are no sets.|
-|`GameCenter_AccessPoint_State_Achievements`|The access point presents a list of achievements.|
-|`GameCenter_AccessPoint_State_Challenges`|The access point presents a list of challenges.|
-|`GameCenter_AccessPoint_State_LocalPlayerProfile`|The access point presents the local player’s profile.|
-|`GameCenter_AccessPoint_State_Dashboard`|The access point presents the dashboard.|
-|`GameCenter_AccessPoint_State_LocalPlayerFriendsList`|The access point presents the friends list.|
+|`TopLeading`|The access point is displayed in the top leading corner of the screen.|
+|`TopTrailing`|The access point is displayed in the top trailing corner of the screen.|
+|`BottomLeading`|The access point is displayed in the bottom leading corner of the screen.|
+|`BottomTrailing`|The access point is displayed in the bottom trailing corner of the screen.|
 
 <br>
+
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# GameCenterAccessPointCoordinate
+
+This enumeration contains the components of the access point's on-screen frame.
+
+These constants are referenced by the following functions:
+
+* [gamecenter_access_point_get_coordinate](accesspoint#gamecenter_access_point_get_coordinate)
+
+<br>
+
+|Member|Description|
+|----|----|
+|`X`|The x coordinate of the frame.|
+|`Y`|The y coordinate of the frame.|
+|`Width`|The width of the frame.|
+|`Height`|The height of the frame.|
+
+<br>
+
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# GameCenterViewState
+
+This enumeration contains the Game Center views that can be presented from the access point.
+
+These constants are referenced by the following functions:
+
+* [gamecenter_access_point_present_with_state](accesspoint#gamecenter_access_point_present_with_state)
+
+<br>
+
+|Member|Description|
+|----|----|
+|`Default`|The default Game Center view.|
+|`Leaderboards`|The leaderboards view.|
+|`Achievements`|The achievements view.|
+|`Challenges`|The challenges view.|
+|`LocalPlayerProfile`|The local player's profile view.|
+|`Dashboard`|The Game Center dashboard.|
+|`LocalPlayerFriendsList`|The local player's friends list view.|
+
+<br>
+
+
+---

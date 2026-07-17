@@ -2,20 +2,26 @@
 
 # **Achievement**
 
+This module provides functions for reporting and loading Game Center achievement progress for the local player on the Apple targets (iOS and macOS).
+
+This module reports and loads achievement PROGRESS; it does not expose the achievement catalog metadata (title, description, artwork).
+
 ## Functions
 
-This module offers a collection of functions designed to address specific tasks and provide utilities for various purposes. Explore the available functions to make the most of the functionalities provided by this module.
+The following functions are provided to work with achievements:
 
-* [GameCenter_Achievement_Report](achievement#gamecenter_achievement_report)
-* [GameCenter_Achievement_ResetAll](achievement#gamecenter_achievement_resetall)
-* [GameCenter_Achievement_Load](achievement#gamecenter_achievement_load)
+* [gamecenter_achievement_report](achievement#gamecenter_achievement_report)
+* [gamecenter_achievement_reset_all](achievement#gamecenter_achievement_reset_all)
+* [gamecenter_achievement_load](achievement#gamecenter_achievement_load)
 
 ## Structs
 
-This module offers a collection of structs, which serve as custom data models for organizing and structuring data. Explore the provided structs to better understand the relationships between data elements and simplify your data manipulation tasks.
+The following structs are used by the achievement functions:
 
-* [PlayerJSON](achievement#playerjson)
-* [AchievementJSON](achievement#achievementjson)
+* [GameCenterAchievement](achievement#gamecenterachievement)
+* [GameCenterAchievementReportResult](achievement#gamecenterachievementreportresult)
+* [GameCenterAchievementResetResult](achievement#gamecenterachievementresetresult)
+* [GameCenterAchievementsResult](achievement#gamecenterachievementsresult)
 
 <br>
 
@@ -23,29 +29,35 @@ This module offers a collection of structs, which serve as custom data models fo
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_Achievement_Report
+# gamecenter_achievement_report
 
-This function requests the Apple GameCenter API to update the completion percentage of the given achievement. The function will not return any value but it will create a request that will trigger a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) callback upon completion.
+This function reports progress for a single achievement to Game Center for the local player.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+The `identifier` is the achievement ID you configured for the game in App Store Connect. The `percent_complete` is the progress to report, given as a whole-number percentage. When the achievement reaches 100% the `show_completion_banner` argument controls whether Game Center displays its built-in completion banner.
+
+> [!NOTE]
+>
+>  GameKit requires percent_complete to be an integer in the range 0..100; values are clamped to that range and rounded to a whole number.
+> [!NOTE]
+>
+>  This function is only available on the Apple targets (iOS and macOS).
+
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> GameCenter_Achievement_Report(identifier, percent, showcompletionbanner)
+> gamecenter_achievement_report(identifier, percent_complete, show_completion_banner, callback)
 > ```
 
 |Argument|Type|Description|
 |----|----|----|
-|identifier|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The identifier for the achievement.|
-|percent|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The new completion percentage.|
-|showcompletionbanner|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to show the completion banner.|
-
-<br>
-
- <br>
+|identifier|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The achievement ID as configured in App Store Connect|
+|percent_complete|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The progress to report, as a whole-number percentage (0..100)|
+|show_completion_banner|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether Game Center shows the built-in completion banner when the achievement reaches 100%|
+|callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function to call once the report attempt finishes|
 
 <br>
 
@@ -57,47 +69,60 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm)
+
+This callback is triggered when the achievement report attempt finishes.
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|"GameCenter_Achievement_Report"|
-|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
-|achievement_id|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unique name of the achievement.|
+|result|[GameCenterAchievementReportResult](achievement#gamecenterachievementreportresult)|A struct containing the result of the report (see [GameCenterAchievementReportResult](achievement#gamecenterachievementreportresult))|
 
 <br>
 
 **Example:**
 
 ```gml
-GameCenter_Achievement_Report("YYAchievement2", 100, true);
+gamecenter_achievement_report("ach_first_win", 100, true, function(_result) {
+    if (_result.success) {
+        show_debug_message($"Reported {_result.identifier} at {_result.percent_complete}%");
+    } else {
+        show_debug_message($"Report failed: {_result.error_message}");
+    }
+});
 ```
+This code reports an achievement as fully completed and shows the completion banner, outputting the outcome in the callback.
 
 <br>
 
-<br>
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_Achievement_ResetAll
+# gamecenter_achievement_reset_all
 
-This function resets all previously earned/reported achievements. This function is for debug purposes only and should not be used in production, unless specifically required.
+This function resets ALL of the local player's achievements for the game.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+> [!NOTE]
+>
+>  This operation is irreversible and clears the progress of every achievement for the local player. It is primarily useful during testing.
+> [!NOTE]
+>
+>  This function is only available on the Apple targets (iOS and macOS).
+
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> GameCenter_Achievement_ResetAll()
+> gamecenter_achievement_reset_all(callback)
 > ```
 
-<br>
-
- <br>
+|Argument|Type|Description|
+|----|----|----|
+|callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function to call once the reset attempt finishes|
 
 <br>
 
@@ -109,46 +134,60 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm)
+
+This callback is triggered when the reset attempt finishes.
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|"GameCenter_Achievement_ResetAll"|
-|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
+|result|[GameCenterAchievementResetResult](achievement#gamecenterachievementresetresult)|A struct containing the result of the reset (see [GameCenterAchievementResetResult](achievement#gamecenterachievementresetresult))|
 
 <br>
 
 **Example:**
 
 ```gml
-GameCenter_Achievement_ResetAll();
+gamecenter_achievement_reset_all(function(_result) {
+    if (_result.success) {
+        show_debug_message("All achievements reset");
+    } else {
+        show_debug_message($"Reset failed: {_result.error_message}");
+    }
+});
 ```
+This code resets all of the local player's achievements and outputs the outcome in the callback.
 
 <br>
 
-<br>
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# GameCenter_Achievement_Load
+# gamecenter_achievement_load
 
-This function will load data from all the achievements the player has progressed on.
+This function loads all of the local player's achievements, returning their current progress as an array of [GameCenterAchievement](achievement#gamecenterachievement).
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+> [!NOTE]
+>
+>  This function reports the local player's achievement PROGRESS; it does not expose the achievement catalog metadata such as title, description or artwork.
+> [!NOTE]
+>
+>  This function is only available on the Apple targets (iOS and macOS).
+
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm).
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> GameCenter_Achievement_Load()
+> gamecenter_achievement_load(callback)
 > ```
 
-<br>
-
- <br>
+|Argument|Type|Description|
+|----|----|----|
+|callback|[Function](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Script_Functions.htm)|The function to call once the achievements have loaded|
 
 <br>
 
@@ -160,61 +199,130 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Callback](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Method_Variables.htm)
+
+This callback is triggered when the achievements have finished loading.
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|"GameCenter_Achievement_Load"|
-|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the task succeeded.|
-|A|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|**JSON formatted string** containing an array of [AchievementJSON](achievement#achievementjson) information (can be parsed into a struct using [json_parse](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm))|
+|result|[GameCenterAchievementsResult](achievement#gamecenterachievementsresult)|A struct containing the result of the load (see [GameCenterAchievementsResult](achievement#gamecenterachievementsresult))|
 
 <br>
 
 **Example:**
 
 ```gml
-GameCenter_Achievement_Load();
+gamecenter_achievement_load(function(_result) {
+    if (_result.success) {
+        array_foreach(_result.achievements, function(_ach) {
+            show_debug_message($"{_ach.identifier}: {_ach.percent_complete}%");
+        });
+    } else {
+        show_debug_message($"Load failed: {_result.error_message}");
+    }
+});
 ```
+This code loads the local player's achievements and outputs each one's progress in the callback.
 
 <br>
 
-<br>
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# PlayerJSON
+# GameCenterAchievement
+
+This struct represents a single achievement's progress for the local player.
 
 This struct is referenced by the following structs:
 
-* [AchievementJSON](achievement#achievementjson)
+* [GameCenterAchievementsResult](achievement#gamecenterachievementsresult)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|alias|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A string the player chooses to identify themself to other players.|
-|displayName|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A string to display for the player.|
-|playerID|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A unique identifier for a player of the game.|
+|identifier|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The achievement ID as configured in App Store Connect|
+|percent_complete|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The current progress as a whole-number percentage (0..100)|
+|is_completed|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the achievement is completed (`true` at 100%)|
+|shows_completion_banner|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether Game Center shows the built-in completion banner for this achievement|
+|player|[GameCenterPlayer](localplayer#gamecenterplayer)|The local player this achievement belongs to (see [GameCenterPlayer](localplayer#gamecenterplayer))|
+|last_reported_date|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The date the achievement progress was last reported, as a GameMaker datetime|
 
 <br>
+
 
 ---
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# AchievementJSON
+# GameCenterAchievementReportResult
+
+This struct contains the result of a [gamecenter_achievement_report](achievement#gamecenter_achievement_report) call.
+
+This struct is referenced by the following functions:
+
+* [gamecenter_achievement_report](achievement#gamecenter_achievement_report)
 
 <br>
 
 |Member|Type|Description|
 |----|----|----|
-|identifier|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A string that identifies the current achievement.|
-|percentComplete|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The complete percentage of the achievement.|
-|isComplete|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the achievement was completed.|
-|showsCompletionBanner|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the achievement shows a completion banner.|
-|player|[PlayerJSON](achievement#playerjson)|A struct containing info on a player|
-|lastReportedDate|[Date](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Maths_And_Numbers/Date_And_Time/date_current_datetime.htm)|A GameMaker compliant date from when the last report occurred.|
+|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the report succeeded|
+|error_code|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The error code (only meaningful when `success` is `false`)|
+|error_message|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message (only meaningful when `success` is `false`)|
+|identifier|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The achievement ID that was reported|
+|percent_complete|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The progress that was reported, as a whole-number percentage (0..100)|
 
 <br>
+
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# GameCenterAchievementResetResult
+
+This struct contains the result of a [gamecenter_achievement_reset_all](achievement#gamecenter_achievement_reset_all) call.
+
+This struct is referenced by the following functions:
+
+* [gamecenter_achievement_reset_all](achievement#gamecenter_achievement_reset_all)
+
+<br>
+
+|Member|Type|Description|
+|----|----|----|
+|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the reset succeeded|
+|error_code|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The error code (only meaningful when `success` is `false`)|
+|error_message|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message (only meaningful when `success` is `false`)|
+
+<br>
+
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# GameCenterAchievementsResult
+
+This struct contains the result of a [gamecenter_achievement_load](achievement#gamecenter_achievement_load) call.
+
+This struct is referenced by the following functions:
+
+* [gamecenter_achievement_load](achievement#gamecenter_achievement_load)
+
+<br>
+
+|Member|Type|Description|
+|----|----|----|
+|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the load succeeded|
+|error_code|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The error code (only meaningful when `success` is `false`)|
+|error_message|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message (only meaningful when `success` is `false`)|
+|achievements|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [GameCenterAchievement](achievement#gamecenterachievement)|The local player's achievements (see [GameCenterAchievement](achievement#gamecenterachievement))|
+
+<br>
+
+
+---

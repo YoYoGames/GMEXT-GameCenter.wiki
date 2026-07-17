@@ -3,13 +3,13 @@
 ### Guides
 
   * [Setup](setup)
-  * [Quick Start Guide](quick_start_guide)
+  * ${page.quick_start_guide}
 
 ### Modules
 
-  * [PresentView](presentview)
-  * [LocalPlayer](localplayer)
-  * [SavedGames](savedgames)
+  * [Present View](presentview)
+  * [Local Player](localplayer)
+  * [Saved Games](savedgames)
   * [Leaderboard](leaderboard)
   * [Achievement](achievement)
-  * [AccessPoint](accesspoint)
+  * [Access Point](accesspoint)

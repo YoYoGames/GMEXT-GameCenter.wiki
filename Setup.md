@@ -4,16 +4,16 @@ The Apple GameCenter extension is to be used alongside your Apple Developer acco
 
 1. For creating leaderboards follow this guide: [Adding Leaderboards](https://developer.apple.com/help/app-store-connect/configure-game-center/configure-leaderboards)
 2. For creating achievements follow the guide: [Adding Achievements](https://developer.apple.com/help/app-store-connect/configure-game-center/configure-achievements)
-3. If you intend to use [SavedGames](savedgames) functionality you need to create a new iCloud container using your Apple developer account dashboard ([dashboard link](https://icloud.developer.apple.com/dashboard/)).
+3. If you intend to use [Saved Games](savedgames) functionality you need to create a new iCloud container using your Apple developer account dashboard ([dashboard link](https://icloud.developer.apple.com/dashboard/)).
 
 
 ## iOS
 
 These are steps specific to the iOS export of the extension:
 
-1. If you intend to use [SavedGames](savedgames) functionality. You will also need to config your project following these steps:
+1. If you intend to use [Saved Games](savedgames) functionality. You will also need to config your project following these steps:
 
-  - Double click the **GameCenter** extension icon on your project:
+  - Double click the **GMGameCenter** extension icon on your project:
 
   ![Asset Browser Extension](assets/images/GameCenter_AssetBrowser_extension.png)
 
@@ -27,7 +27,7 @@ These are steps specific to the iOS export of the extension:
 
   In this panel you need to make sure you have the following code in the `SAVED GAMES SECTION`:
 
-```gml
+```xml
 	<key>com.apple.developer.icloud-container-identifiers</key>
 	<array>
 		<string>iCloud.${YYBundleIdentifier}</string>
@@ -54,7 +54,7 @@ These are steps specific to the macOS export, in order to properly make use of G
 
   ![Asset Browser Extension](assets/images/gamecenter_macos_config2.png)
 
-3. If you intend to use [SavedGames](savedgames) functionality, you will need to also add the **"iCloud"** capability.
+3. If you intend to use [Saved Games](savedgames) functionality, you will need to also add the **"iCloud"** capability.
 
 > [!TIP]
 > To add this capability follow step `2.` and search for **"iCloud"** and double click it to add it to your project.
